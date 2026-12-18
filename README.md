@@ -43,3 +43,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 ## v21: video words and spaced review
 - Video Hub vocabulary: "+ Save" to My words.
 - My words: review card (Show meaning, Again / Good). Leitner boxes with gaps 1, 2, 4, 8, 16, 32 days; Again returns the word today. Due saved words are added to the due count (`dueAll`). Own scheduler, separate from the deck SRS. Tests: tests/t21.js (mock).
+
+## v22: English sentence structure
+- New page English > Sentence structure: 10 colour-coded analysed sentences (8 roles, main/subordinate clauses), 4 steps, 5 wrong/right pairs, role-labelling exercise (not scored). AI-written, not checked against a grammar reference. Tests: tests/t22.js (mock).
