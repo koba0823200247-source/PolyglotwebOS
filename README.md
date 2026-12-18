@@ -28,3 +28,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v17
 - English and Mandarin word cards: open-data additions (Open English WordNet, wncc-en, CC-CEDICT). Data attribution is listed on the Sources page. Derived CC-CEDICT data stays under CC BY-SA 3.0.
+
+## v18
+- 69 detailed German words: 5 AI-written example sentences each (was 3). Highlight patterns extended for separable verbs.
