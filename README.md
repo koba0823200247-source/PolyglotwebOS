@@ -22,3 +22,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v15
 - German grammar g3 (word order) and g4 (subordinate clauses): colour sentence analysis (7 word roles + main/subordinate clause bars), step by step, wrong/right table, and a role-labelling exercise. Colours match the existing grammar pages.
+
+## v16
+- 26 German verbs: personal conjugation tables (Präsens, Präteritum, Perfekt) built from rules, checked against the principal parts in the data, plus a 4-question practice per verb.
