@@ -19,3 +19,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 - Vocabulary Plus entries: word network (from co/sy/an/rel), "not yet added" marker for the German definition, example count, 3 original SVG illustrations (Fortschritt, Entscheidung, Herausforderung).
 - Skills Lab (preview): reading structure map of the 51-sentence text, conversation flowchart, writing structure and exercises.
 - Fix: German Visual Lab overflowed sideways at 390 px (class `.vs` collision).
+
+## v15
+- German grammar g3 (word order) and g4 (subordinate clauses): colour sentence analysis (7 word roles + main/subordinate clause bars), step by step, wrong/right table, and a role-labelling exercise. Colours match the existing grammar pages.
