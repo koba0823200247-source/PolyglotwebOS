@@ -25,3 +25,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v16
 - 26 German verbs: personal conjugation tables (Präsens, Präteritum, Perfekt) built from rules, checked against the principal parts in the data, plus a 4-question practice per verb.
+
+## v17
+- English and Mandarin word cards: open-data additions (Open English WordNet, wncc-en, CC-CEDICT). Data attribution is listed on the Sources page. Derived CC-CEDICT data stays under CC BY-SA 3.0.
