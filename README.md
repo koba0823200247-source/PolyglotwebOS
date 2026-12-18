@@ -36,3 +36,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 - Video Hub: a card explains a Gemini Gem (instructions with copy button). The pasted Gemini answer (URL/TITLE/CHANNEL/LANGUAGE/TRANSCRIPT) is parsed and fed to the existing generator. Transcript accuracy depends on Gemini; there is no automatic Gemini-to-site transfer.
 - News Lab (preview): headlines from RSS feeds (tagesschau, DW, BBC, Guardian) read through the Parallel Search connector (`web_fetch`); lessons written by Claude from the article, never showing article text; web-search fallback; stale-feed warning. Needs claude.ai viewer capabilities `sample(webSearch)` and `mcp(Parallel Search/web_fetch)`.
 - Tested only with a mocked `claude.use` (tests/t19.js), not in the real viewer.
+
+## v20: My words
+- News Lab lessons: "+ Save" next to each vocabulary item. New page "My words" (nav): list per language, remove, 10-question meaning quiz (needs 4+ words with different meanings). Stored in `S.nw` (included in backup export). Tested with mocks (tests/t20.js).
