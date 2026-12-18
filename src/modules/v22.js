@@ -43,5 +43,5 @@ P.esa=function(){return'<h1>English: sentence structure <span class="tag">Previe
  +'<div class="card"><h2>Step by step</h2>'+EG.steps.map(function(d){return'<div class="ex"><b>'+esc(d[0])+'</b><br><span>'+esc(d[1])+'</span></div>'}).join("")+'</div>'
  +eEx()+'<div class="card"><h2>Wrong and right</h2>'+vtb(["Wrong","Right","理由"],EG.pairs)+'</div>'
  +'<p class="mu">Written by Claude. The role names are a simplified school-grammar set (for example, "that" in a relative clause is shown as a connecting word). Not checked against a grammar reference and not reviewed by a native speaker.</p>'};
-SUBN.en.push(["esa","Sentence structure"]);PAR.esa="h_en";
+window.E22={ER:ER,EC:EC,eSent:eSent,eLegend:eLegend};SUBN.en.push(["esa","Sentence structure"]);PAR.esa="h_en";
 })();

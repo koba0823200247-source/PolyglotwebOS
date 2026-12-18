@@ -46,3 +46,6 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v22: English sentence structure
 - New page English > Sentence structure: 10 colour-coded analysed sentences (8 roles, main/subordinate clauses), 4 steps, 5 wrong/right pairs, role-labelling exercise (not scored). AI-written, not checked against a grammar reference. Tests: tests/t22.js (mock).
+
+## v23: English grammar topics
+- English > Grammar topics: passive voice, conditionals, relative clauses. Each: form table, colour-coded examples (v22 roles), wrong/right pairs, 8-question quiz (saved to progress and mistake log). AI-written, not checked against a grammar reference. Tests: tests/t23.js (mock).
