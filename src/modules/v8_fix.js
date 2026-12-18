@@ -1,0 +1,10 @@
+/* ===== V8a: fixes ===== */
+try{DK.ko.forEach(function(c){if(c.id==="ko.u1.v11"&&!c.ex){c.ex="제 이름은 하나예요.";c.er="Je ireumeun Hanayeyo.";c.eb="私の名前はハナです。"}})}catch(e){}
+function cardMx(l,c){var all=deck(l),f=c.f.replace(/\s*\(.*\)/,""),pool=shuf(all.filter(function(x){return x.id!==c.id&&x.b!==c.b})).slice(0,3);if(pool.length<3)return;
+ var q="What does “"+f+"” mean?",k=l+"|"+q+"|"+c.b;S.mx=S.mx||{};var e=S.mx[k]||{n:0};S.mx[k]={q:q,o:[c.b].concat(pool.map(function(x){return x.b})),a:c.b,e:(c.r?c.r+" · ":"")+c.b,l:l,t:"mc",mis:"card",n:e.n+1,d:td()}}
+var __dkrate=A.dkrate;A.dkrate=function(v,t){var p=String(v).split("|");if(p[1]==="n"){try{var c=dkQueue(p[0],(U.dku||{})[p[0]]||0)[0];if(c)cardMx(p[0],c)}catch(e){}}return __dkrate(v,t)};
+var __derate=A.derate;A.derate=function(v,t){if(v!=="k"){try{var w=dQueue()[0];if(w){var same=DEF.filter(function(x){return x[2]===w[2]&&x[3]!==w[3]});if(same.length<3)same=same.concat(shuf(DEF.filter(function(x){return x[2]!==w[2]&&x[3]!==w[3]})).slice(0,3-same.length));if(same.length>=3){var q="What does “"+w[1]+"” mean?",k="de|"+q+"|"+w[3];S.mx=S.mx||{};var e=S.mx[k]||{n:0};S.mx[k]={q:q,o:[w[3]].concat(shuf(same).slice(0,3).map(function(x){return x[3]})),a:w[3],e:"Rank "+w[0]+" · "+w[2]+" · "+w[3],l:"de",t:"mc",mis:"card",n:e.n+1,d:td()}}}}catch(x){}}return __derate(v,t)};
+var __rv2=P.review;P.review=function(){return __rv2().replace("Not included: German Core cards, Italian exercises, and word cards. Those have their own review.","Word cards you mark “Not yet” are added here as meaning questions. Italian exercises have their own review.")};
+/* tables: readable on phones */
+function tbLabels(){document.querySelectorAll("table.tb").forEach(function(t){var th=[].map.call(t.querySelectorAll("thead th"),function(x){return x.textContent});if(!th.length)return;t.classList.add(th.length>5?"stk":"wrap");t.querySelectorAll("tbody tr").forEach(function(r){[].forEach.call(r.children,function(td,i){if(th[i])td.setAttribute("data-l",th[i])})})})}
+var __render7=render;render=function(){__render7();tbLabels()};

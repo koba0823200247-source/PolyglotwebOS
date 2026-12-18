@@ -1,0 +1,3764 @@
+[
+ {
+  "id": "de-bb438f8191",
+  "lang": "de",
+  "text": "Ich möchte einen Kaffee, bitte.",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-a5bc14dd7d",
+  "lang": "de",
+  "text": "Können Sie das bitte noch einmal wiederholen?",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-e41b2f73cb",
+  "lang": "de",
+  "text": "Am Wochenende fahren wir nach Hamburg.",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-2ba8336c4e",
+  "lang": "de",
+  "text": "Wenn ich mehr Zeit hätte, würde ich öfter Sport machen.",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-f09718253b",
+  "lang": "de",
+  "text": "Entschuldigung, wie komme ich zum Bahnhof?",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-08601c623c",
+  "lang": "de",
+  "text": "Das Meeting wurde auf nächsten Dienstag verschoben.",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-e1f480171a",
+  "lang": "de",
+  "text": "Ich hatte gestern leider keine Zeit, die E-Mail zu beantworten.",
+  "src": "audiolab"
+ },
+ {
+  "id": "de-4e0707c9bf",
+  "lang": "de",
+  "text": "Obwohl es geregnet hat, sind wir spazieren gegangen.",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-7a48fac34a",
+  "lang": "en",
+  "text": "Could you send me the report by Friday, please?",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-e498094c5d",
+  "lang": "en",
+  "text": "I'd like to schedule a meeting for next week.",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-c8e93bd3bd",
+  "lang": "en",
+  "text": "The quarterly results were better than we expected.",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-f44f2aca94",
+  "lang": "en",
+  "text": "She said she would call back as soon as she had finished.",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-31da41b5ba",
+  "lang": "en",
+  "text": "Would you mind turning the volume down a little?",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-5cf5757178",
+  "lang": "en",
+  "text": "We need to reach a decision before the end of the month.",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-bd7060c986",
+  "lang": "en",
+  "text": "If I had known about the delay, I would have booked an earlier flight.",
+  "src": "audiolab"
+ },
+ {
+  "id": "en-568866cfa3",
+  "lang": "en",
+  "text": "The proposal looks promising, but there are still a few risks to consider.",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-7ae8261cec",
+  "lang": "it",
+  "text": "Vorrei un caffè, per favore.",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-231c63e87f",
+  "lang": "it",
+  "text": "Dov'è la stazione?",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-cfe0910267",
+  "lang": "it",
+  "text": "Mi piace molto la cucina italiana.",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-16d50bdc12",
+  "lang": "it",
+  "text": "Ieri sera abbiamo mangiato la pizza con i nostri amici.",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-1ab930d2c8",
+  "lang": "it",
+  "text": "Scusi, può parlare più lentamente?",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-4d2461d560",
+  "lang": "it",
+  "text": "Che ore sono?",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-f3c1814d6a",
+  "lang": "it",
+  "text": "Domani vado a Roma con il treno delle otto.",
+  "src": "audiolab"
+ },
+ {
+  "id": "it-a2a93fea95",
+  "lang": "it",
+  "text": "Non capisco bene, può ripetere, per favore?",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-5aea5368e6",
+  "lang": "zh",
+  "text": "你好，我想喝一杯咖啡。",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-19fb9055bc",
+  "lang": "zh",
+  "text": "请问，地铁站在哪里？",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-7c7aa1b9bc",
+  "lang": "zh",
+  "text": "我明天要去北京。",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-de19a5e0b5",
+  "lang": "zh",
+  "text": "今天天气很好，我们去公园吧。",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-d867fabdfc",
+  "lang": "zh",
+  "text": "你会说英语吗？",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-ca25fce426",
+  "lang": "zh",
+  "text": "我不太明白，请再说一遍。",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-b1544339fd",
+  "lang": "zh",
+  "text": "这个多少钱？",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-eabb11d970",
+  "lang": "zh",
+  "text": "我每天早上七点起床。",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-7b8a5356be",
+  "lang": "ko",
+  "text": "안녕하세요. 커피 한 잔 주세요.",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-70aac02e9d",
+  "lang": "ko",
+  "text": "화장실이 어디예요?",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-84301137bb",
+  "lang": "ko",
+  "text": "한국어를 공부하고 있어요.",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-e57a6b5af5",
+  "lang": "ko",
+  "text": "감사합니다.",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-8096ee3b0d",
+  "lang": "ko",
+  "text": "얼마예요?",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-785d85930a",
+  "lang": "ko",
+  "text": "천천히 말해 주세요.",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-3d11ba8acc",
+  "lang": "ko",
+  "text": "저는 독일 사람이에요.",
+  "src": "audiolab"
+ },
+ {
+  "id": "ko-f5e85a8a27",
+  "lang": "ko",
+  "text": "내일 친구를 만나요.",
+  "src": "audiolab"
+ },
+ {
+  "id": "zh-dc78c0509e",
+  "lang": "zh",
+  "text": "我是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-0aae2fd455",
+  "lang": "zh",
+  "text": "你好吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-70e661e6e9",
+  "lang": "zh",
+  "text": "他是老师。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-71574a63a0",
+  "lang": "zh",
+  "text": "她是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-76c61e7fdb",
+  "lang": "zh",
+  "text": "我们是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4d68c803d4",
+  "lang": "zh",
+  "text": "你们是老师吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-18e36b09e3",
+  "lang": "zh",
+  "text": "他们是德国人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-1cc3b0b898",
+  "lang": "zh",
+  "text": "我是日本人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-7a2c5ac727",
+  "lang": "zh",
+  "text": "你是学生吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a3b1ed3067",
+  "lang": "zh",
+  "text": "我不是老师。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-71463142e8",
+  "lang": "zh",
+  "text": "你好!",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-84204292a4",
+  "lang": "zh",
+  "text": "你好,老师!",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-cd90b2eb5c",
+  "lang": "zh",
+  "text": "谢谢你!",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-62aa13483b",
+  "lang": "zh",
+  "text": "——谢谢!——不客气。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-9d66ba8660",
+  "lang": "zh",
+  "text": "对不起,老师。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5aa321fc02",
+  "lang": "zh",
+  "text": "——对不起!——没关系。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-11cb31927f",
+  "lang": "zh",
+  "text": "老师,再见!",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-68b6f4e72f",
+  "lang": "zh",
+  "text": "请进。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-eeb37baa98",
+  "lang": "zh",
+  "text": "我叫小明。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-3bdd299bba",
+  "lang": "zh",
+  "text": "你叫什么名字?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f3eb595755",
+  "lang": "zh",
+  "text": "我的名字是小明。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-b38fe13d72",
+  "lang": "zh",
+  "text": "他是日本人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f4d40e83cf",
+  "lang": "zh",
+  "text": "她是中国人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5d69a04647",
+  "lang": "zh",
+  "text": "他是美国人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-d298fa9e39",
+  "lang": "zh",
+  "text": "她是英国人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-c77d880462",
+  "lang": "zh",
+  "text": "我朋友是法国人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-d1651f03ae",
+  "lang": "zh",
+  "text": "他是韩国人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-dbb0fea9f1",
+  "lang": "zh",
+  "text": "我学意大利语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-811cf4a202",
+  "lang": "zh",
+  "text": "他是我的朋友。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ba27d51b7e",
+  "lang": "zh",
+  "text": "你是哪国人?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-d00ea2ebbf",
+  "lang": "zh",
+  "text": "我也是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a72f6c7547",
+  "lang": "zh",
+  "text": "我说汉语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-cd1f090483",
+  "lang": "zh",
+  "text": "我学汉语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a6ed2cc7ff",
+  "lang": "zh",
+  "text": "我说英语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-67789dfaea",
+  "lang": "zh",
+  "text": "他说日语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4596fff21b",
+  "lang": "zh",
+  "text": "我家有三口人。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-2b792cb90e",
+  "lang": "zh",
+  "text": "我爸爸是医生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-cb41646e49",
+  "lang": "zh",
+  "text": "我妈妈是老师。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-2f1454d23f",
+  "lang": "zh",
+  "text": "我有一个哥哥。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-97a3026871",
+  "lang": "zh",
+  "text": "我姐姐是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-2cdb1f7e46",
+  "lang": "zh",
+  "text": "我弟弟是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-2b49f01fa4",
+  "lang": "zh",
+  "text": "我妹妹学汉语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-eeadd7e195",
+  "lang": "zh",
+  "text": "他有一个儿子。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f06334e16d",
+  "lang": "zh",
+  "text": "她有一个女儿。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4ec336b6a8",
+  "lang": "zh",
+  "text": "我有哥哥。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-b02c601111",
+  "lang": "zh",
+  "text": "我没有姐姐。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a98c91a727",
+  "lang": "zh",
+  "text": "这是我的书。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-025668b1d4",
+  "lang": "zh",
+  "text": "我有两个朋友。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-7bcbbfdb48",
+  "lang": "zh",
+  "text": "这是我家。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-de6431dd4d",
+  "lang": "zh",
+  "text": "一二三,三二一。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f91165c863",
+  "lang": "zh",
+  "text": "四五六,六五四。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-1b96470d7b",
+  "lang": "zh",
+  "text": "七八九十。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4f9595887c",
+  "lang": "zh",
+  "text": "我有零块钱。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ce073b983f",
+  "lang": "zh",
+  "text": "一百块。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5b9ebadd3e",
+  "lang": "zh",
+  "text": "我二十岁。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-e20916dc92",
+  "lang": "zh",
+  "text": "这个多少钱?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5bd7c16f38",
+  "lang": "zh",
+  "text": "这本书十块。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-31631411df",
+  "lang": "zh",
+  "text": "多少钱?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a83e4dd5fd",
+  "lang": "zh",
+  "text": "你几岁?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-1e012a1526",
+  "lang": "zh",
+  "text": "这个不贵。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4de2261d8a",
+  "lang": "zh",
+  "text": "这个不便宜。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-56e7876f19",
+  "lang": "zh",
+  "text": "今天是星期一。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-d3b3368ae2",
+  "lang": "zh",
+  "text": "明天我有课。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f26838b836",
+  "lang": "zh",
+  "text": "昨天是星期天。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-6bcb3a93d7",
+  "lang": "zh",
+  "text": "今天星期几?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-65cffaf57c",
+  "lang": "zh",
+  "text": "现在是十二月。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-77fca3e989",
+  "lang": "zh",
+  "text": "今天十三号。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-efa0e82075",
+  "lang": "zh",
+  "text": "今年我二十岁。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5e26a70368",
+  "lang": "zh",
+  "text": "现在三点。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a741767485",
+  "lang": "zh",
+  "text": "三点十分。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-3768a3cb27",
+  "lang": "zh",
+  "text": "三点半。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-e142b06a85",
+  "lang": "zh",
+  "text": "现在几点?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ba321fdb8b",
+  "lang": "zh",
+  "text": "早上我有课。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-473a09694d",
+  "lang": "zh",
+  "text": "晚上你有课吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-daadab6e53",
+  "lang": "zh",
+  "text": "明天有课。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-28a5c2ec62",
+  "lang": "zh",
+  "text": "你什么时候有课?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4b4101dc4a",
+  "lang": "zh",
+  "text": "我喝水。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-1d85acd058",
+  "lang": "zh",
+  "text": "我看书。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-0e5f19ce29",
+  "lang": "zh",
+  "text": "我听音乐。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-55af1b3460",
+  "lang": "zh",
+  "text": "我喜欢音乐。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5765f78545",
+  "lang": "zh",
+  "text": "我写汉字。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ccb1d49498",
+  "lang": "zh",
+  "text": "汉字很难。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-e63f71fef7",
+  "lang": "zh",
+  "text": "我读书。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-3f95f32fcc",
+  "lang": "zh",
+  "text": "我每天工作。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-551ac61ded",
+  "lang": "zh",
+  "text": "我十一点睡觉。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-c646e7c9e7",
+  "lang": "zh",
+  "text": "我七点起床。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ec84816fc7",
+  "lang": "zh",
+  "text": "我们都是学生。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-344b34bfee",
+  "lang": "zh",
+  "text": "我看电视。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-14b3330fae",
+  "lang": "zh",
+  "text": "你做什么?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-698f29dab4",
+  "lang": "zh",
+  "text": "我每天学汉语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-55410cae71",
+  "lang": "zh",
+  "text": "我想吃米饭。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-49d4884332",
+  "lang": "zh",
+  "text": "我想吃面条。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-60dcad8aa6",
+  "lang": "zh",
+  "text": "我要面包。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-183fede85f",
+  "lang": "zh",
+  "text": "我不吃肉。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-fef9d91b91",
+  "lang": "zh",
+  "text": "我喜欢吃鱼。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-0bbce9ce1e",
+  "lang": "zh",
+  "text": "这个菜好吃吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-37175767f3",
+  "lang": "zh",
+  "text": "这个菜很好吃。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a6c9c5eb60",
+  "lang": "zh",
+  "text": "我要一个苹果。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-6a5dc9ef6a",
+  "lang": "zh",
+  "text": "我喝茶。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-019ed7d0e6",
+  "lang": "zh",
+  "text": "我想喝咖啡。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-cdbbb05fee",
+  "lang": "zh",
+  "text": "我们吃吧。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-98568b5eda",
+  "lang": "zh",
+  "text": "我想买苹果。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-278cd0e5a6",
+  "lang": "zh",
+  "text": "这是商店。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-54845e9b2e",
+  "lang": "zh",
+  "text": "请问,多少钱?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-9e3646735d",
+  "lang": "zh",
+  "text": "我在家。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-8a5d292a06",
+  "lang": "zh",
+  "text": "我去学校。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f672ab45d6",
+  "lang": "zh",
+  "text": "你来我家吧。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-dc81b24d5b",
+  "lang": "zh",
+  "text": "学校在这儿。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ce296af36f",
+  "lang": "zh",
+  "text": "医院在哪儿?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-b25056049d",
+  "lang": "zh",
+  "text": "银行在那儿。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-b86e647408",
+  "lang": "zh",
+  "text": "车站在哪儿?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-117d430504",
+  "lang": "zh",
+  "text": "饭店在学校旁边。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-8acb290045",
+  "lang": "zh",
+  "text": "我去超市买面包。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-12d930617c",
+  "lang": "zh",
+  "text": "我在这儿。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-294902a87d",
+  "lang": "zh",
+  "text": "你在哪儿?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-a4accfe3fb",
+  "lang": "zh",
+  "text": "银行在学校左边。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5ea5a696f0",
+  "lang": "zh",
+  "text": "超市在学校右边。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-849574e48a",
+  "lang": "zh",
+  "text": "饭店在银行旁边。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-2a2e4b3e07",
+  "lang": "zh",
+  "text": "车站在前面。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-17e129f7b7",
+  "lang": "zh",
+  "text": "我坐地铁。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-fd8aa03002",
+  "lang": "zh",
+  "text": "地铁站在前面。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-73acaef5ce",
+  "lang": "zh",
+  "text": "我坐公共汽车。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-8141a7c371",
+  "lang": "zh",
+  "text": "我坐出租车去。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-315ed73d20",
+  "lang": "zh",
+  "text": "我坐火车去。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-6704b951c8",
+  "lang": "zh",
+  "text": "他坐飞机去。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-0b4559460a",
+  "lang": "zh",
+  "text": "怎么去?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-6e6770069f",
+  "lang": "zh",
+  "text": "我吃了。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-1a0a273052",
+  "lang": "zh",
+  "text": "我们走吧。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-8cf5d5d4bc",
+  "lang": "zh",
+  "text": "我到了。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f00201e11f",
+  "lang": "zh",
+  "text": "请等一下。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-65a41f40bd",
+  "lang": "zh",
+  "text": "我们明天见面吧。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-5fe8cb0e5a",
+  "lang": "zh",
+  "text": "再见!",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-65ef5443cd",
+  "lang": "zh",
+  "text": "他开车。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-fdef85745d",
+  "lang": "zh",
+  "text": "这是我的车。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ca8053e9cf",
+  "lang": "zh",
+  "text": "学校不远。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-ffc7f91812",
+  "lang": "zh",
+  "text": "车站近吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-b6ba2441c6",
+  "lang": "zh",
+  "text": "我学习汉语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-d5907a0a1a",
+  "lang": "zh",
+  "text": "我在大学学习。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-9815953f89",
+  "lang": "zh",
+  "text": "我会说汉语。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-1e1abc5199",
+  "lang": "zh",
+  "text": "你能来吗?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-e62345ea5e",
+  "lang": "zh",
+  "text": "我很忙。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-7a54076e4b",
+  "lang": "zh",
+  "text": "我今天很忙。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-4da928288c",
+  "lang": "zh",
+  "text": "我喜欢运动。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-3c6add4779",
+  "lang": "zh",
+  "text": "我会游泳。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-56da8d1725",
+  "lang": "zh",
+  "text": "我喜欢唱歌。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-99933b2ee5",
+  "lang": "zh",
+  "text": "我喜欢旅游。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-f692604da6",
+  "lang": "zh",
+  "text": "我喜欢看电影。",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-db85e2dea5",
+  "lang": "zh",
+  "text": "你为什么学汉语?",
+  "src": "deck-example"
+ },
+ {
+  "id": "zh-3568f9ba6b",
+  "lang": "zh",
+  "text": "因为我喜欢。",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-06cb2917a0",
+  "lang": "ko",
+  "text": "안녕하세요, 선생님!",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-126eda0d8c",
+  "lang": "ko",
+  "text": "죄송합니다, 선생님.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-672e949339",
+  "lang": "ko",
+  "text": "네, 학생이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fa50119e14",
+  "lang": "ko",
+  "text": "아니요, 학생이 아니에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-de42ac5415",
+  "lang": "ko",
+  "text": "안녕히 가세요!",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-8e5ccb9c42",
+  "lang": "ko",
+  "text": "안녕히 계세요!",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-d8992d8316",
+  "lang": "ko",
+  "text": "처음 뵙겠습니다.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-4d7f18bd46",
+  "lang": "ko",
+  "text": "만나서 반갑습니다.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-f3e20ae188",
+  "lang": "ko",
+  "text": "저는 학생이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-17aefa067c",
+  "lang": "ko",
+  "text": "제 이름은 하나예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3b43902ada",
+  "lang": "ko",
+  "text": "저는 한국 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a16d39f700",
+  "lang": "ko",
+  "text": "저는 일본 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-21f9986df2",
+  "lang": "ko",
+  "text": "일본 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-14320411eb",
+  "lang": "ko",
+  "text": "선생님이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6b6d1477e8",
+  "lang": "ko",
+  "text": "미국 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-0f6e33f7e9",
+  "lang": "ko",
+  "text": "중국 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-57504c3480",
+  "lang": "ko",
+  "text": "독일 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-0ba9eb4bc8",
+  "lang": "ko",
+  "text": "프랑스 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-5c79a91adf",
+  "lang": "ko",
+  "text": "영국 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-71a84b8206",
+  "lang": "ko",
+  "text": "한국 사람이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-e8c9332440",
+  "lang": "ko",
+  "text": "저는 회사원이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-9f7581b70e",
+  "lang": "ko",
+  "text": "의사예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-4be67b845b",
+  "lang": "ko",
+  "text": "간호사예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c52f39c29f",
+  "lang": "ko",
+  "text": "요리사예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a78f646ffa",
+  "lang": "ko",
+  "text": "가수예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-f915ccd7e1",
+  "lang": "ko",
+  "text": "제가 학생이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-bff1f41390",
+  "lang": "ko",
+  "text": "저는 의사가 아니에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-1c0c0a461d",
+  "lang": "ko",
+  "text": "어느 나라 사람이에요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-89cb2c5ef0",
+  "lang": "ko",
+  "text": "직업이 뭐예요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3cab15cd8a",
+  "lang": "ko",
+  "text": "이름이 뭐예요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c7affdf013",
+  "lang": "ko",
+  "text": "이 책이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-68b0abede6",
+  "lang": "ko",
+  "text": "저 가방이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-de0b23b9d1",
+  "lang": "ko",
+  "text": "연필이 없어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-ddba94679b",
+  "lang": "ko",
+  "text": "휴대폰이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-ffba6fce60",
+  "lang": "ko",
+  "text": "컴퓨터가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-b3db6f34f4",
+  "lang": "ko",
+  "text": "의자가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-daa7ab8827",
+  "lang": "ko",
+  "text": "책상이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-951d074eb3",
+  "lang": "ko",
+  "text": "교실에 책상이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-13146ed535",
+  "lang": "ko",
+  "text": "집에 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-ed3cfce6e0",
+  "lang": "ko",
+  "text": "학교가 어디예요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-af703db863",
+  "lang": "ko",
+  "text": "책이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6b328a0daa",
+  "lang": "ko",
+  "text": "이 사람은 선생님이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-53d22efd74",
+  "lang": "ko",
+  "text": "그 사람은 학생이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c138cd80ae",
+  "lang": "ko",
+  "text": "저 사람은 선생님이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-46a4cda30a",
+  "lang": "ko",
+  "text": "우리 가족이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-4eefba18fc",
+  "lang": "ko",
+  "text": "아버지는 회사원이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-908d594503",
+  "lang": "ko",
+  "text": "어머니는 선생님이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-50e784ae3e",
+  "lang": "ko",
+  "text": "형이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-4040e72dd4",
+  "lang": "ko",
+  "text": "누나가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-8b79108d02",
+  "lang": "ko",
+  "text": "오빠가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-d57204fdeb",
+  "lang": "ko",
+  "text": "언니가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-82e5dc901e",
+  "lang": "ko",
+  "text": "동생이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-7a1a8fcef5",
+  "lang": "ko",
+  "text": "할아버지는 한국에 계세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-7d236637b4",
+  "lang": "ko",
+  "text": "할머니가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-4e9ea537e7",
+  "lang": "ko",
+  "text": "부모님은 독일에 계세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fda0336fdd",
+  "lang": "ko",
+  "text": "할아버지께서 계세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-74287678b9",
+  "lang": "ko",
+  "text": "선생님께서 계세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-b6b73ef685",
+  "lang": "ko",
+  "text": "저 분은 선생님이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-cf040a0672",
+  "lang": "ko",
+  "text": "하나, 둘, 셋!",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-1d380ba51c",
+  "lang": "ko",
+  "text": "넷, 다섯, 여섯.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fd61d659b4",
+  "lang": "ko",
+  "text": "일곱, 여덟, 아홉, 열.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-163b1cda8b",
+  "lang": "ko",
+  "text": "일, 이, 삼.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3437a22caa",
+  "lang": "ko",
+  "text": "사, 오, 육.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-827788f575",
+  "lang": "ko",
+  "text": "칠, 팔, 구, 십.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3de3f2a010",
+  "lang": "ko",
+  "text": "백 원이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-553eb9efe4",
+  "lang": "ko",
+  "text": "천 원이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a8bb5b3f78",
+  "lang": "ko",
+  "text": "만 원이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c8f24839b5",
+  "lang": "ko",
+  "text": "사과 세 개예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-eeb8aa43a0",
+  "lang": "ko",
+  "text": "학생이 두 명이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-93110bb076",
+  "lang": "ko",
+  "text": "스무 살이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fa057d77dd",
+  "lang": "ko",
+  "text": "몇 살이에요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6ad2f011d4",
+  "lang": "ko",
+  "text": "오늘은 월요일이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-68c71c7efd",
+  "lang": "ko",
+  "text": "내일은 화요일이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-480dcff203",
+  "lang": "ko",
+  "text": "어제는 일요일이었어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-cd1b381816",
+  "lang": "ko",
+  "text": "오늘 무슨 요일이에요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6b17376a57",
+  "lang": "ko",
+  "text": "월요일이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a33ac6bcfe",
+  "lang": "ko",
+  "text": "주말이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-9ec4e54b50",
+  "lang": "ko",
+  "text": "세 시예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6658c55ff2",
+  "lang": "ko",
+  "text": "지금 세 시예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-865d6bb491",
+  "lang": "ko",
+  "text": "아침 일곱 시예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-2fa2cc9598",
+  "lang": "ko",
+  "text": "저녁 여섯 시예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-97f7f526cc",
+  "lang": "ko",
+  "text": "밤 열 시예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-0894c865ea",
+  "lang": "ko",
+  "text": "십이월이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a4dfeedf83",
+  "lang": "ko",
+  "text": "십삼일이에요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-caf7829a38",
+  "lang": "ko",
+  "text": "아홉 시부터예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-e5b6e6f37e",
+  "lang": "ko",
+  "text": "다섯 시까지예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-d702401631",
+  "lang": "ko",
+  "text": "언제예요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fdf3c918c6",
+  "lang": "ko",
+  "text": "일곱 시에 일어나요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-70fc90ab4c",
+  "lang": "ko",
+  "text": "열한 시에 자요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3251b51e8a",
+  "lang": "ko",
+  "text": "밥을 먹어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-b21134c25c",
+  "lang": "ko",
+  "text": "물을 마셔요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-1e5cd6241c",
+  "lang": "ko",
+  "text": "학교에 가요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-11f707c4b7",
+  "lang": "ko",
+  "text": "집에 와요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-40f85988ed",
+  "lang": "ko",
+  "text": "영화를 봐요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-d21d6b8989",
+  "lang": "ko",
+  "text": "공부를 해요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-00b38d378e",
+  "lang": "ko",
+  "text": "회사에서 일해요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-135537177f",
+  "lang": "ko",
+  "text": "친구를 만나요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fbe50fe292",
+  "lang": "ko",
+  "text": "김밥 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-8b058d0b33",
+  "lang": "ko",
+  "text": "비빔밥 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-01f46f4262",
+  "lang": "ko",
+  "text": "불고기가 맛있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3eadee90ec",
+  "lang": "ko",
+  "text": "김치를 먹어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-7445007e83",
+  "lang": "ko",
+  "text": "커피 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c23adce8ee",
+  "lang": "ko",
+  "text": "주스 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-5b2e5e7f54",
+  "lang": "ko",
+  "text": "맥주 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-07f17257b8",
+  "lang": "ko",
+  "text": "사과 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-7bf50e6a0b",
+  "lang": "ko",
+  "text": "김치가 맛있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-ae37a9da67",
+  "lang": "ko",
+  "text": "물 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-27122a2034",
+  "lang": "ko",
+  "text": "이거 얼마예요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-fd962d4f43",
+  "lang": "ko",
+  "text": "이거 주세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-365e09d0e5",
+  "lang": "ko",
+  "text": "너무 비싸요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-45aa6fe2e2",
+  "lang": "ko",
+  "text": "이거 싸요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a01398fa29",
+  "lang": "ko",
+  "text": "안 먹어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-34a2d442b5",
+  "lang": "ko",
+  "text": "못 먹어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6b6ed74aed",
+  "lang": "ko",
+  "text": "가게에 가요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-e3639d007f",
+  "lang": "ko",
+  "text": "어제 공부했어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-60489233be",
+  "lang": "ko",
+  "text": "밥을 먹었어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-d9faa993a1",
+  "lang": "ko",
+  "text": "학교에 갔어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-74d7f403cd",
+  "lang": "ko",
+  "text": "친구가 왔어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-371ce7e49d",
+  "lang": "ko",
+  "text": "영화를 봤어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-9659b5a008",
+  "lang": "ko",
+  "text": "친구를 만났어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c8c291ac78",
+  "lang": "ko",
+  "text": "친구한테 전화했어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-72c7b9ef2e",
+  "lang": "ko",
+  "text": "전화했어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-4fc7b30e34",
+  "lang": "ko",
+  "text": "친구에게 선물을 줬어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-dff2948e06",
+  "lang": "ko",
+  "text": "수업이 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-f46033d948",
+  "lang": "ko",
+  "text": "시험이 있었어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-c922b372a9",
+  "lang": "ko",
+  "text": "숙제를 했어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-843f369aa4",
+  "lang": "ko",
+  "text": "대학교에 다녀요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-0638f7fbe2",
+  "lang": "ko",
+  "text": "회사에 다녀요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-0c290d0875",
+  "lang": "ko",
+  "text": "회의가 있어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-3ab32bb71c",
+  "lang": "ko",
+  "text": "요즘 바빠요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-06fa67bf9f",
+  "lang": "ko",
+  "text": "버스를 탈 거예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-1a17c00492",
+  "lang": "ko",
+  "text": "지하철로 가요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-9295b90bf2",
+  "lang": "ko",
+  "text": "택시로 갈 거예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-b2487027d3",
+  "lang": "ko",
+  "text": "기차로 가요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-21678fda2a",
+  "lang": "ko",
+  "text": "비행기로 갈 거예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-a53cb164a1",
+  "lang": "ko",
+  "text": "자전거로 가요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6e999e4ba8",
+  "lang": "ko",
+  "text": "버스를 타요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-1fed690c0c",
+  "lang": "ko",
+  "text": "역이 어디예요?",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-0fe3804464",
+  "lang": "ko",
+  "text": "길이 멀어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6df77be79e",
+  "lang": "ko",
+  "text": "오른쪽으로 가세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-aafda8141a",
+  "lang": "ko",
+  "text": "왼쪽으로 가세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-eb9f90dfac",
+  "lang": "ko",
+  "text": "똑바로 가세요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-5fbeb86c59",
+  "lang": "ko",
+  "text": "버스로 가요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-6f48f52281",
+  "lang": "ko",
+  "text": "내일 갈 거예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-dbc542bf02",
+  "lang": "ko",
+  "text": "역이 멀어요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-7810070f5c",
+  "lang": "ko",
+  "text": "학교가 가까워요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-f5204b338b",
+  "lang": "ko",
+  "text": "여기예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "ko-b2bf371161",
+  "lang": "ko",
+  "text": "저기예요.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bbac731c12",
+  "lang": "it",
+  "text": "Ciao, Marco!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b235349f8c",
+  "lang": "it",
+  "text": "Buongiorno, signora.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7e22f2c08c",
+  "lang": "it",
+  "text": "Buonasera, Anna.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0e78f90c74",
+  "lang": "it",
+  "text": "Buonanotte, Luca!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-30623199c1",
+  "lang": "it",
+  "text": "Arrivederci, Paolo!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b9d52ca548",
+  "lang": "it",
+  "text": "ArrivederLa, signora Rossi.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-addb259c2c",
+  "lang": "it",
+  "text": "Buongiorno, signora Rossi.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d42a1943c7",
+  "lang": "it",
+  "text": "Grazie, Anna!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-56c6399bd5",
+  "lang": "it",
+  "text": "— Grazie! — Prego!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4e65914902",
+  "lang": "it",
+  "text": "— Un po' di acqua? — Sì, per favore.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9112a1e799",
+  "lang": "it",
+  "text": "Scusa, Anna!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4f9453dd36",
+  "lang": "it",
+  "text": "Scusi, signora!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4996ede919",
+  "lang": "it",
+  "text": "Sì, grazie.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-3ec2c904a3",
+  "lang": "it",
+  "text": "No, grazie.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-67b98d9bba",
+  "lang": "it",
+  "text": "Piacere, Marco!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-894f3ab7f3",
+  "lang": "it",
+  "text": "Mi chiamo Giulia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2e049c034e",
+  "lang": "it",
+  "text": "Ciao! Come ti chiami?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ae0fbccb21",
+  "lang": "it",
+  "text": "Buongiorno! Come si chiama?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ae6b3fb0dd",
+  "lang": "it",
+  "text": "Ciao, Anna! Come stai?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f966b5cc99",
+  "lang": "it",
+  "text": "Buonasera, signora! Come sta?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4e4ef21dfd",
+  "lang": "it",
+  "text": "Bene, grazie.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2d9d3fd4fe",
+  "lang": "it",
+  "text": "— Come stai? — Male.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4d496bf5e2",
+  "lang": "it",
+  "text": "— Come stai? — Così così.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-65404892d2",
+  "lang": "it",
+  "text": "Come si scrive il nome?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-da95dd200d",
+  "lang": "it",
+  "text": "Come si scrive il cognome?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f4ce2711de",
+  "lang": "it",
+  "text": "Roma è in Italia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-17a870d17b",
+  "lang": "it",
+  "text": "Berlino è in Germania.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-60bc762caa",
+  "lang": "it",
+  "text": "Tokyo è in Giappone.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6ed61b524c",
+  "lang": "it",
+  "text": "Parigi è in Francia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b2e0f08aec",
+  "lang": "it",
+  "text": "Madrid è in Spagna.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f1540afec7",
+  "lang": "it",
+  "text": "Londra è in Inghilterra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2c5fcec796",
+  "lang": "it",
+  "text": "Pechino è in Cina.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-38e744767a",
+  "lang": "it",
+  "text": "Seul è in Corea.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5c398e0485",
+  "lang": "it",
+  "text": "Zurigo è in Svizzera.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0953390f00",
+  "lang": "it",
+  "text": "Vienna è in Austria.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-246241a30a",
+  "lang": "it",
+  "text": "Marco è italiano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-07d2ab61c3",
+  "lang": "it",
+  "text": "Anna è tedesca.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-3a3f68aae3",
+  "lang": "it",
+  "text": "Yuki è giapponese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ce2a28e28e",
+  "lang": "it",
+  "text": "Sophie è francese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6503bb5dd0",
+  "lang": "it",
+  "text": "Carlos è spagnolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2c1b94ca94",
+  "lang": "it",
+  "text": "Emma è inglese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9782de741c",
+  "lang": "it",
+  "text": "Li è cinese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ca97f45402",
+  "lang": "it",
+  "text": "Min è coreano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-cd81047f5b",
+  "lang": "it",
+  "text": "Paolo è svizzero.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-01c00cd1cc",
+  "lang": "it",
+  "text": "Luca è americano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-3e6aa6f1cb",
+  "lang": "it",
+  "text": "Ciao! Di dove sei?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ad10dd77a5",
+  "lang": "it",
+  "text": "Buongiorno! Di dov'è?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e1adc4c564",
+  "lang": "it",
+  "text": "Siamo studenti.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-90eb27cace",
+  "lang": "it",
+  "text": "Anche io sono studente.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d495ee53f3",
+  "lang": "it",
+  "text": "Il libro è sul tavolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-db991cb900",
+  "lang": "it",
+  "text": "Il quaderno è nuovo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c86874b01c",
+  "lang": "it",
+  "text": "La penna è blu.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bfdfa82a03",
+  "lang": "it",
+  "text": "Ho una matita.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b84d899be0",
+  "lang": "it",
+  "text": "Lo zaino è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d414b40766",
+  "lang": "it",
+  "text": "Il computer è sul tavolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-558c7c1de1",
+  "lang": "it",
+  "text": "Il telefono è nuovo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-74fe8ede5e",
+  "lang": "it",
+  "text": "La sedia è vicino alla finestra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-fc5fcd3f0b",
+  "lang": "it",
+  "text": "Il tavolo è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-16a4fc6381",
+  "lang": "it",
+  "text": "La finestra è aperta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c0e6d14b72",
+  "lang": "it",
+  "text": "La porta è chiusa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-551530922a",
+  "lang": "it",
+  "text": "La lavagna è nera.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d719cc1ff4",
+  "lang": "it",
+  "text": "L'aula è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-53bdf7cd87",
+  "lang": "it",
+  "text": "Lo studente è italiano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5a85392b3e",
+  "lang": "it",
+  "text": "La studentessa è tedesca.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-dafee62c61",
+  "lang": "it",
+  "text": "L'insegnante è simpatico.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-077574ec24",
+  "lang": "it",
+  "text": "L'amico di Marco è americano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f7ba294786",
+  "lang": "it",
+  "text": "L'amica di Anna è francese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0854a00194",
+  "lang": "it",
+  "text": "Lunedì studio italiano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-8e41fe90f4",
+  "lang": "it",
+  "text": "Martedì lavoro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-401734731a",
+  "lang": "it",
+  "text": "Mercoledì ho lezione.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-23aec598be",
+  "lang": "it",
+  "text": "Giovedì sono a casa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e7ed999a42",
+  "lang": "it",
+  "text": "Venerdì sono stanco.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-787ecbaeb4",
+  "lang": "it",
+  "text": "Sabato è il mio giorno libero.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7a0c4bfcef",
+  "lang": "it",
+  "text": "Domenica mangio con la famiglia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e8c261368f",
+  "lang": "it",
+  "text": "Ho zero euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-86465471fb",
+  "lang": "it",
+  "text": "Ho uno zaino.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9d56c9e260",
+  "lang": "it",
+  "text": "Ho due sorelle.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5e6af506f4",
+  "lang": "it",
+  "text": "Ho tre libri.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4dd5d3b413",
+  "lang": "it",
+  "text": "Abbiamo quattro sedie.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-59092dd6e6",
+  "lang": "it",
+  "text": "Ho cinque penne.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2747825999",
+  "lang": "it",
+  "text": "Ho sei quaderni.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-a0095f019f",
+  "lang": "it",
+  "text": "Ci sono sette giorni.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-74e2e80796",
+  "lang": "it",
+  "text": "Ho otto euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c1ea5dd564",
+  "lang": "it",
+  "text": "Hanno nove anni.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6a701735fa",
+  "lang": "it",
+  "text": "Costa dieci euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4b03687e09",
+  "lang": "it",
+  "text": "Ho venti anni.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bcb2722f62",
+  "lang": "it",
+  "text": "Costa cinquanta euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-903efde598",
+  "lang": "it",
+  "text": "Il libro costa cento euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-25c368ce12",
+  "lang": "it",
+  "text": "Costa tre euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4a15829e01",
+  "lang": "it",
+  "text": "Il prezzo è basso.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ef1cb92c95",
+  "lang": "it",
+  "text": "Ho un computer.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-98d76f687a",
+  "lang": "it",
+  "text": "Quanto costa il libro?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6f47d66eae",
+  "lang": "it",
+  "text": "Chi è Marco?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9504eb404f",
+  "lang": "it",
+  "text": "Dove abiti?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-13e56d2289",
+  "lang": "it",
+  "text": "Che cosa hai?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c81ae10eea",
+  "lang": "it",
+  "text": "Quando hai lezione?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c8d6456eb5",
+  "lang": "it",
+  "text": "Perché studi italiano?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7d0277b3bb",
+  "lang": "it",
+  "text": "Come stai?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d563507e65",
+  "lang": "it",
+  "text": "Parlo italiano e inglese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-cf43dfbeab",
+  "lang": "it",
+  "text": "Abito a Kleve.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-40ac5f2287",
+  "lang": "it",
+  "text": "Lavoro in un ufficio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-27d9ec5b35",
+  "lang": "it",
+  "text": "Studio italiano ogni giorno.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7bf7cae592",
+  "lang": "it",
+  "text": "Imparo molte parole.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f0f6d41912",
+  "lang": "it",
+  "text": "Ascolto la musica.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-96b9cc4716",
+  "lang": "it",
+  "text": "Guardo un film.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4412e03c82",
+  "lang": "it",
+  "text": "Canto con gli amici.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-99e2f692e6",
+  "lang": "it",
+  "text": "Ballo il sabato.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-3073f66d84",
+  "lang": "it",
+  "text": "Gioco a calcio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6202c51fb4",
+  "lang": "it",
+  "text": "Suono la chitarra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9bd184cfd3",
+  "lang": "it",
+  "text": "Viaggiamo in Italia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5fa507b4ac",
+  "lang": "it",
+  "text": "Cucino la pasta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7b1fad79c9",
+  "lang": "it",
+  "text": "Compro il pane.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c3a01ad1c0",
+  "lang": "it",
+  "text": "Mangiamo la pizza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ca9befdd08",
+  "lang": "it",
+  "text": "Il film è bello.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-27afaa2638",
+  "lang": "it",
+  "text": "Nel tempo libero leggo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-86925098b5",
+  "lang": "it",
+  "text": "Spesso guardo un film.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-04ff43a49d",
+  "lang": "it",
+  "text": "Studio sempre la sera.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-47bbba12ed",
+  "lang": "it",
+  "text": "Non ascolto mai la radio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b74bb9f436",
+  "lang": "it",
+  "text": "Qualche volta cucino.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1d87c57219",
+  "lang": "it",
+  "text": "Il fine settimana viaggio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0fa615cedb",
+  "lang": "it",
+  "text": "Leggo un libro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0e2e4bb79b",
+  "lang": "it",
+  "text": "Scrivo un'e-mail.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7f0c3d821b",
+  "lang": "it",
+  "text": "Vedo un amico.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7ebb369a7b",
+  "lang": "it",
+  "text": "Prendo un caffè.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-708bf47693",
+  "lang": "it",
+  "text": "Rispondo alla domanda.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-18f6d5b63b",
+  "lang": "it",
+  "text": "Dormo otto ore.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-8ea054b53f",
+  "lang": "it",
+  "text": "Parto domani.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-17e9f22557",
+  "lang": "it",
+  "text": "Apro la finestra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2b29fe3b4d",
+  "lang": "it",
+  "text": "Capisco l'italiano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-29f9c78046",
+  "lang": "it",
+  "text": "Finisco alle cinque.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-35111bd5c4",
+  "lang": "it",
+  "text": "Il lavoro è interessante.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-000558c736",
+  "lang": "it",
+  "text": "L'ingegnere lavora a Milano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f153519af4",
+  "lang": "it",
+  "text": "Il medico è gentile.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-beac2fe70e",
+  "lang": "it",
+  "text": "Il cuoco prepara la pasta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b21cd8d16f",
+  "lang": "it",
+  "text": "Il cameriere porta il caffè.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-69e8db053d",
+  "lang": "it",
+  "text": "L'impiegato lavora in banca.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-79cfe1e30f",
+  "lang": "it",
+  "text": "Marco è alto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ebb34bd71c",
+  "lang": "it",
+  "text": "Il tavolo è basso.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-3d8e4f5bd5",
+  "lang": "it",
+  "text": "Il medico è giovane.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-26b0890607",
+  "lang": "it",
+  "text": "Anna è simpatica.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-58368515fa",
+  "lang": "it",
+  "text": "Il cameriere è gentile.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6f7414f45a",
+  "lang": "it",
+  "text": "La città è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-cc8819579b",
+  "lang": "it",
+  "text": "L'ufficio è piccolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d591c1bc03",
+  "lang": "it",
+  "text": "Il computer è nuovo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b0a78eabbf",
+  "lang": "it",
+  "text": "Il libro è vecchio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6726fc49f3",
+  "lang": "it",
+  "text": "La mia famiglia è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-05ed1e7beb",
+  "lang": "it",
+  "text": "Mia madre lavora.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-710e52e47b",
+  "lang": "it",
+  "text": "Mio padre è medico.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-109dbe0850",
+  "lang": "it",
+  "text": "Mio fratello studia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-890d0c45e2",
+  "lang": "it",
+  "text": "Mia sorella è giovane.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-696738df1d",
+  "lang": "it",
+  "text": "Il figlio ha tre anni.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7cde6db0f3",
+  "lang": "it",
+  "text": "La figlia studia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b01f39341c",
+  "lang": "it",
+  "text": "Mio nonno ha settant'anni.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-61b6d4a097",
+  "lang": "it",
+  "text": "Mia nonna cucina bene.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-51b9393251",
+  "lang": "it",
+  "text": "Mio zio abita a Roma.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-513ddd5129",
+  "lang": "it",
+  "text": "Mia zia è simpatica.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bc97254816",
+  "lang": "it",
+  "text": "Mio cugino gioca a calcio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-427c71e6b9",
+  "lang": "it",
+  "text": "Suo marito è francese.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-24023bc685",
+  "lang": "it",
+  "text": "Sua moglie è medico.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-afa13c1111",
+  "lang": "it",
+  "text": "I miei genitori abitano a Torino.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0c7fe4b8f8",
+  "lang": "it",
+  "text": "Il mio compleanno è a maggio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c0c03129d8",
+  "lang": "it",
+  "text": "Sabato c'è una festa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-8735268aa8",
+  "lang": "it",
+  "text": "Ho un regalo per te.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-cd07307873",
+  "lang": "it",
+  "text": "Invito gli amici.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5b56161f41",
+  "lang": "it",
+  "text": "A Natale mangio con la famiglia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-78f0e98f02",
+  "lang": "it",
+  "text": "A Pasqua viaggiamo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-28c51e2b87",
+  "lang": "it",
+  "text": "Le vacanze sono in agosto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1d7f2cabbd",
+  "lang": "it",
+  "text": "Vieni alla festa? Volentieri!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-8defcce128",
+  "lang": "it",
+  "text": "Auguri, Anna!",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-afcc1272d1",
+  "lang": "it",
+  "text": "Mangiamo insieme.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f49dbb8266",
+  "lang": "it",
+  "text": "Scusi, che ore sono?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-484c75ca5f",
+  "lang": "it",
+  "text": "La mattina studio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-974a944af5",
+  "lang": "it",
+  "text": "Il pomeriggio lavoro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-02427be18a",
+  "lang": "it",
+  "text": "La sera guardo un film.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1ec25955d6",
+  "lang": "it",
+  "text": "La strada è lunga.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c1fa32df20",
+  "lang": "it",
+  "text": "La piazza è bella.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-81154535fb",
+  "lang": "it",
+  "text": "La stazione è vicina.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-3ffda323b5",
+  "lang": "it",
+  "text": "Il bar è aperto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-127c20cd72",
+  "lang": "it",
+  "text": "La banca è chiusa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e02fe09014",
+  "lang": "it",
+  "text": "C'è una farmacia qui.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bd0ec2f591",
+  "lang": "it",
+  "text": "Il supermercato è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-a5fdc28155",
+  "lang": "it",
+  "text": "Il museo è aperto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-60a6c8bde3",
+  "lang": "it",
+  "text": "L'ospedale è lontano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2247df3d41",
+  "lang": "it",
+  "text": "La banca è a destra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d9b3126084",
+  "lang": "it",
+  "text": "La farmacia è a sinistra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-46ab7476fa",
+  "lang": "it",
+  "text": "Va' sempre dritto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2295937177",
+  "lang": "it",
+  "text": "Il bar è vicino.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b8b623f4a3",
+  "lang": "it",
+  "text": "La stazione è lontana.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f569e4f239",
+  "lang": "it",
+  "text": "Il bar è davanti alla stazione.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-524b7c6067",
+  "lang": "it",
+  "text": "La banca è dietro la piazza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-79c5c2cda1",
+  "lang": "it",
+  "text": "La farmacia è accanto al bar.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2d6e41c745",
+  "lang": "it",
+  "text": "Gira a destra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-babfce4c02",
+  "lang": "it",
+  "text": "Attraversi la piazza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-caebcf3e3e",
+  "lang": "it",
+  "text": "Scusi, dov'è la stazione?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1dfc6408d0",
+  "lang": "it",
+  "text": "Compro del pane.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6c6f0049a6",
+  "lang": "it",
+  "text": "Mangio la pasta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e3276ac547",
+  "lang": "it",
+  "text": "Mi piace il riso.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f8b369ec66",
+  "lang": "it",
+  "text": "Non mangio carne.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-59b719e0db",
+  "lang": "it",
+  "text": "Il pesce è fresco.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4326d3b9f0",
+  "lang": "it",
+  "text": "Mangio la frutta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-965026e4a2",
+  "lang": "it",
+  "text": "La verdura è buona.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-fe8ab46621",
+  "lang": "it",
+  "text": "Mi piace il formaggio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-a5c159efed",
+  "lang": "it",
+  "text": "Bevo il latte.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4cac6ba141",
+  "lang": "it",
+  "text": "Vorrei dell'acqua.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-909b276621",
+  "lang": "it",
+  "text": "Vorrei un caffè.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0e158d25bf",
+  "lang": "it",
+  "text": "Il vino è rosso.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-430e2093d9",
+  "lang": "it",
+  "text": "Bevo una birra.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-27e1dce347",
+  "lang": "it",
+  "text": "Bevo il tè.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ae5c840699",
+  "lang": "it",
+  "text": "Mi piace la pizza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4a94356709",
+  "lang": "it",
+  "text": "Il gelato è buono.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f1844a163d",
+  "lang": "it",
+  "text": "La colazione è alle sette.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1d1573bd5e",
+  "lang": "it",
+  "text": "Il pranzo è all'una.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-14c4273dce",
+  "lang": "it",
+  "text": "La cena è alle otto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-778ad15514",
+  "lang": "it",
+  "text": "Il conto, per favore.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-8d0497021d",
+  "lang": "it",
+  "text": "Il menù è sul tavolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2db8e2503d",
+  "lang": "it",
+  "text": "Ordino una pizza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-05c09339b1",
+  "lang": "it",
+  "text": "Mi piace il caffè.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f49f16db48",
+  "lang": "it",
+  "text": "Bevo molta acqua.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ce84ccfe6a",
+  "lang": "it",
+  "text": "Mi sveglio alle sette.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-49db262fa2",
+  "lang": "it",
+  "text": "Mi alzo presto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5edae0d8d3",
+  "lang": "it",
+  "text": "Mi lavo la mattina.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-27b710c751",
+  "lang": "it",
+  "text": "Mi vesto in fretta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-25800b7c8d",
+  "lang": "it",
+  "text": "Mi riposo la domenica.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-98258897b6",
+  "lang": "it",
+  "text": "Vado a scuola.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6e2e2b29e7",
+  "lang": "it",
+  "text": "Faccio colazione.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-638058da68",
+  "lang": "it",
+  "text": "Vengo alla festa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c74986e44c",
+  "lang": "it",
+  "text": "Voglio un caffè.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bbbac8749b",
+  "lang": "it",
+  "text": "Posso entrare?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-99f4baae79",
+  "lang": "it",
+  "text": "Devo studiare.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-690762aa05",
+  "lang": "it",
+  "text": "Torno tardi.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-281139c6ea",
+  "lang": "it",
+  "text": "Di solito mangio alle otto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-03d07ce3df",
+  "lang": "it",
+  "text": "Prima faccio la doccia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-f1bcbd689d",
+  "lang": "it",
+  "text": "Dopo studio.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-205265e683",
+  "lang": "it",
+  "text": "Poi vado al lavoro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c48ba7f8f7",
+  "lang": "it",
+  "text": "Faccio la doccia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5f9cd140a8",
+  "lang": "it",
+  "text": "Studio all'università.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-653cfd9a1e",
+  "lang": "it",
+  "text": "Sono a casa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e801751c06",
+  "lang": "it",
+  "text": "Vado in treno.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-43a9c78a22",
+  "lang": "it",
+  "text": "Prendo l'autobus.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-af353c8b43",
+  "lang": "it",
+  "text": "Vado in bicicletta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-36ece8f10a",
+  "lang": "it",
+  "text": "Vado a piedi.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-357fd80373",
+  "lang": "it",
+  "text": "Ieri sono andato al cinema.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5125bd83c0",
+  "lang": "it",
+  "text": "La settimana scorsa ho viaggiato.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d077d02c9d",
+  "lang": "it",
+  "text": "Ho già mangiato.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-23d4511dfe",
+  "lang": "it",
+  "text": "Non ho ancora finito.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-ef9afcfeda",
+  "lang": "it",
+  "text": "Sono arrivato due ore fa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0440caf997",
+  "lang": "it",
+  "text": "Il negozio è aperto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-db0026f044",
+  "lang": "it",
+  "text": "Il vestito è nuovo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4d5f79c4f9",
+  "lang": "it",
+  "text": "Le scarpe sono nuove.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-fa924fc778",
+  "lang": "it",
+  "text": "La maglietta costa dieci euro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-401571300a",
+  "lang": "it",
+  "text": "I pantaloni sono blu.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c4831a7bbc",
+  "lang": "it",
+  "text": "Che taglia porta?",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4bbae2dc9d",
+  "lang": "it",
+  "text": "Compro un biglietto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-bc76177fbc",
+  "lang": "it",
+  "text": "Il viaggio è lungo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-32001f4685",
+  "lang": "it",
+  "text": "L'aereo parte alle otto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7cc1fe0bbc",
+  "lang": "it",
+  "text": "La valigia è pesante.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-c866a782c9",
+  "lang": "it",
+  "text": "L'albergo è in centro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-a847dd29cc",
+  "lang": "it",
+  "text": "Prenoto una camera.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6f1dacf197",
+  "lang": "it",
+  "text": "Ho il passaporto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7d831d15cc",
+  "lang": "it",
+  "text": "La camera è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-7e2d953b1f",
+  "lang": "it",
+  "text": "Il bagaglio è pesante.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-4492c3093a",
+  "lang": "it",
+  "text": "Ieri ho comprato un libro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0e5c5afcc1",
+  "lang": "it",
+  "text": "Sono andata in centro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1ae5d15402",
+  "lang": "it",
+  "text": "Sono stato a Roma.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-d210af4e1e",
+  "lang": "it",
+  "text": "Ho mangiato la pizza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-280cac430f",
+  "lang": "it",
+  "text": "Ho fatto la doccia.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5b7fea93b6",
+  "lang": "it",
+  "text": "L'appartamento è piccolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5ffe9f403e",
+  "lang": "it",
+  "text": "La camera da letto è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-67e71f4b3c",
+  "lang": "it",
+  "text": "La cucina è luminosa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9980269ab6",
+  "lang": "it",
+  "text": "Il bagno è piccolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-2f364e2671",
+  "lang": "it",
+  "text": "Il soggiorno ha un divano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-5d616d780e",
+  "lang": "it",
+  "text": "Il letto è comodo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-70998ff7b1",
+  "lang": "it",
+  "text": "Il divano è nuovo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9316b2f12b",
+  "lang": "it",
+  "text": "L'armadio è grande.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-8f756efed4",
+  "lang": "it",
+  "text": "Il giardino è piccolo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b20de6f567",
+  "lang": "it",
+  "text": "Abito al terzo piano.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-9d88f62fa5",
+  "lang": "it",
+  "text": "Non c'è l'ascensore.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e262acd72c",
+  "lang": "it",
+  "text": "L'affitto è alto.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-0b4dc1464d",
+  "lang": "it",
+  "text": "Abito in centro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-6424283092",
+  "lang": "it",
+  "text": "Il parco è vicino.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-1969e057f1",
+  "lang": "it",
+  "text": "La chiesa è antica.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-b79a6a055d",
+  "lang": "it",
+  "text": "Il cinema è chiuso.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-79f94ad346",
+  "lang": "it",
+  "text": "Il teatro è in piazza.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e384c842f3",
+  "lang": "it",
+  "text": "La biblioteca è aperta.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-445214b7bc",
+  "lang": "it",
+  "text": "La strada è rumorosa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-242614f0fc",
+  "lang": "it",
+  "text": "Il quartiere è tranquillo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e394d7501b",
+  "lang": "it",
+  "text": "Il divano è comodo.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-63a8746e5c",
+  "lang": "it",
+  "text": "La camera è luminosa.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-e9b91e785c",
+  "lang": "it",
+  "text": "L'affitto è caro.",
+  "src": "deck-example"
+ },
+ {
+  "id": "it-80f1af0919",
+  "lang": "it",
+  "text": "Il ristorante è economico.",
+  "src": "deck-example"
+ }
+]
