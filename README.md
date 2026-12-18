@@ -49,3 +49,7 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v23: English grammar topics
 - English > Grammar topics: passive voice, conditionals, relative clauses. Each: form table, colour-coded examples (v22 roles), wrong/right pairs, 8-question quiz (saved to progress and mistake log). AI-written, not checked against a grammar reference. Tests: tests/t23.js (mock).
+
+## v24
+- German grammar g1 (tenses and mood), g2 (passive), g5 (infinitive constructions): colour-coded sentence analysis (6 sentences each) and role-labelling exercise, inserted before "Common mistakes". tests/t24.js; tests/t15.js now expects the exercise on g1 and g5.
+- English grammar topics extended with Prepositions (time, place, duration, deadline) and Articles (a / the / none): form table, 5 analysed examples, 6 wrong/right pairs, 8-question quiz each (tests/t23.js, 5 topics). AI-written, not reviewed by a native speaker.

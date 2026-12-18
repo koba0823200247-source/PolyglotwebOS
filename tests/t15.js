@@ -36,7 +36,7 @@ for(const k of ['g3','g4']){
  await p.evaluate(k=>{var f=k==='g3'?A.grq3:A.grq;f();render()},k);const q=await p.evaluate(()=>({n:U.q.items.length,mis:U.q.mis}));ck(w+' '+k+' practice '+q.n+' questions',q.mis==='gr.'+k&&q.n===(k==='g3'?20:19));
  await p.evaluate(()=>{U.q=null;render()})}
 // other topics unaffected
-for(const k of ['g1','g5','g10','g13']){await p.evaluate(k=>{U.gt=k;U.q=null;render()},k);const h=await p.innerText('body');ck(w+' '+k+' still has diagram',/Diagram/.test(h)&&!/Label the roles/.test(h))}
+for(const k of ['g1','g5','g10','g13']){await p.evaluate(k=>{U.gt=k;U.q=null;render()},k);const h=await p.innerText('body');const analysed=(k==='g1'||k==='g5');ck(w+' '+k+' diagram kept; exercise only where added (v24)',/Diagram/.test(h)&&(analysed?/Label the roles/.test(h):!/Label the roles/.test(h)))}
 for(const pgn of ['home','h_de','h_en','h_it','review','prog','visual','vplus','skl','gr']){await p.evaluate(x=>{U.gt=null;U.q=null;nav(x)},pgn);await p.waitForTimeout(30);if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))ck(w+' '+pgn+' hscroll',false)}
 await p.evaluate(()=>{nav('gr');U.gt='g4';U.q=null;render()});await p.locator('.sa-s').first().scrollIntoViewIfNeeded();await p.screenshot({path:'v15_g4_'+w+'.png',fullPage:true});
 ck(w+' no page errors',errs.length===0);if(errs.length)console.log(errs.slice(0,3));await c.close()}

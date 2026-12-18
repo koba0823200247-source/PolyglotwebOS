@@ -55,15 +55,51 @@ var T={
    ["Which word can be left out? The report ____ she wrote was long.",["that","who","whose","where"],"that","目的語の関係詞は省略できます。"],
    ["The students ____ passed the exam got a certificate.",["who","whose","where","which"],"who","人で、主語の役をします。"],
    ["He is the colleague ____ I share an office with.",["that","where","whose","what"],"that","人を説明し、節の中で目的語の役をします。省略もできます。"],
-   ["The idea ____ she proposed was accepted.",["that","who","whose","where"],"that","物を説明し、目的語の役をする関係詞です。"]]}
+   ["The idea ____ she proposed was accepted.",["that","who","whose","where"],"that","物を説明し、目的語の役をする関係詞です。"]]} ,pre:{n:"Prepositions 前置詞（時・場所・期間）",
+  intro:"日本語の「に」「で」は、英語では at / on / in などに分かれます。時と場所の前置詞は、どれも「点 → 面・日 → 広がり」の順に考えると整理できます。期間は for / since / during、期限は by / until を使い分けます。",
+  head:["Use","Preposition","Example"],
+  rows:[["Clock time, a point","at","The meeting starts at 9 o'clock."],["Day, date","on","We met on Monday."],["Month, year, season","in","She moved to Essen in 2024."],["Length of time","for","I have lived here for three years."],["Starting point","since","I have worked here since March."],["Deadline (not later than)","by","Please send it by Friday."],["Until (continues up to)","until","The shop is open until 8 p.m."],["Point place","at","He is waiting at the station."],["Inside, a city or country","in","The keys are in the drawer."],["Surface, transport","on","The poster is on the wall."]],
+  ex:[X("The meeting starts at 9 o'clock on Monday.","会議は月曜日の9時に始まる。時刻は at、曜日は on です。小さい単位から大きい単位の順に並べるのが普通です。",[{k:"main",w:[["The meeting","S"],["starts","V"],["at 9 o'clock","A"],["on Monday.","A"]]}]),
+   X("I have lived here for three years.","私はここに3年間住んでいる。期間の長さは for、完了形と使います。",[{k:"main",w:[["I","S"],["have","V"],["lived","V2"],["here","A"],["for three years.","A"]]}]),
+   X("She has worked here since March.","彼女は3月からここで働いている。起点は since で、これも完了形と使います。",[{k:"main",w:[["She","S"],["has","V"],["worked","V2"],["here","A"],["since March.","A"]]}]),
+   X("Please send the report by Friday.","金曜日までにレポートを送ってください。by は期限です。命令文では主語を省きます。",[{k:"main",w:[["Please",null],["send","V"],["the report","O"],["by Friday.","A"]]}]),
+   X("We stayed at the hotel during the conference.","私たちは会議の間、そのホテルに泊まった。during のあとは出来事の名詞です。",[{k:"main",w:[["We","S"],["stayed","V"],["at the hotel","A"],["during the conference.","A"]]}])],
+  pairs:[["I will see you in Monday.","I will see you on Monday.","曜日と日付は on です。"],["I live here since 2020.","I have lived here since 2020.","since は現在完了と使います。"],["I work here for three years.","I have worked here for three years.","今まで続く期間の for も、完了形と使います。"],["She arrived to the station at 8.","She arrived at the station at 8.","arrive のあとは at（場所の点）か in（都市・国）です。to は使いません。"],["The report is due until Friday.","The report is due by Friday.","期限（遅くとも）は by です。until は「その時まで続く」意味です。"],["I was waiting on the bus stop.","I was waiting at the bus stop.","地点は at です。"]],
+  q:[["The train leaves ____ 7:45.",["at","on","in","by"],"at","時刻は at です。"],
+   ["My birthday is ____ 14 July.",["on","in","at","by"],"on","日付は on です。"],
+   ["I have studied German ____ two years.",["for","since","during","by"],"for","期間の長さは for です。"],
+   ["I have studied German ____ 2024.",["since","for","during","until"],"since","起点（2024年）があるので since です。"],
+   ["Please finish the task ____ Friday. (Friday is the deadline.)",["by","until","for","during"],"by","期限（遅くとも）は by です。"],
+   ["The office is open ____ 6 p.m., then it closes.",["until","by","since","during"],"until","6時まで続く、という意味です。"],
+   ["The poster is ____ the wall.",["on","at","in","by"],"on","壁などの面には on を使います。"],
+   ["She arrived ____ the airport at noon.",["at","in","to","on"],"at","arrive のあとは at + 場所の点、in + 都市・国です。to は使いません。"]]}
+ ,art:{n:"Articles 冠詞（a / the / なし）",
+  intro:"日本語には冠詞がないので、選び方を決まりで覚えます。初めて出てくる数えられるものは a / an、話し手と聞き手が特定できるものは the、一般的な話や数えられない名詞は冠詞なしです。",
+  head:["Case","Article","Example"],
+  rows:[["First mention, one of many","a / an","I bought a laptop yesterday."],["Already known, or only one","the","The laptop is very fast. / The sun rises in the east."],["General: plural or uncountable","(none)","Prices are rising. / Water is essential."],["Job or kind after be","a / an","She is an engineer."],["Superlative, ordinal","the","He is the best player. / the first day"],["Fixed phrases","(none)","by bus, at home, go to work"]],
+  ex:[X("I bought a laptop yesterday.","昨日、ノートパソコンを買った。初めて出てくる、数えられる名詞は a です。",[{k:"main",w:[["I","S"],["bought","V"],["a laptop","O"],["yesterday.","A"]]}]),
+   X("The laptop is very fast.","そのノートパソコンはとても速い。すでに話に出たものは the です。",[{k:"main",w:[["The laptop","S"],["is","V"],["very fast.","C"]]}]),
+   X("Prices are rising.","物価が上がっている。一般的な複数形は、冠詞なしです。",[{k:"main",w:[["Prices","S"],["are","V"],["rising.","V2"]]}]),
+   X("She is an engineer.","彼女は技術者だ。職業は a / an を付けます。母音の音の前では an です。",[{k:"main",w:[["She","S"],["is","V"],["an engineer.","C"]]}]),
+   X("He is the best player in the team.","彼はチームで一番の選手だ。最上級には the を付けます。",[{k:"main",w:[["He","S"],["is","V"],["the best player","C"],["in the team.","A"]]}])],
+  pairs:[["I am student.","I am a student.","数えられる名詞の単数形には、a か the が必要です。"],["The life is short.","Life is short.","一般的な話で、数えられない名詞は冠詞なしです。"],["She plays the football.","She plays football.","スポーツ名には the を付けません。"],["I have a luggage.","I have some luggage. / I have a bag.","luggage は数えられない名詞です。a は付けません。"],["He is best player.","He is the best player.","最上級には the を付けます。"],["I go to the work by the bus.","I go to work by bus.","go to work と by bus は、冠詞なしの決まった形です。"]],
+  q:[["I saw ____ interesting film yesterday.",["an","a","the","(no article)"],"an","interesting は母音の音で始まるので an です。"],
+   ["I saw a film yesterday. ____ film was about space.",["The","A","An","(no article)"],"The","すでに話に出た film なので the です。"],
+   ["____ water boils at 100 degrees Celsius.",["(no article)","A","An","The"],"(no article)","一般的な事実で、数えられない名詞なので、冠詞なしです。"],
+   ["She works as ____ translator.",["a","an","the","(no article)"],"a","職業は a を付けます。translator は子音の音で始まります。"],
+   ["He is ____ tallest student in the class.",["the","a","an","(no article)"],"the","最上級には the を付けます。"],
+   ["We usually go to work ____.",["by bus","by the bus","by a bus","in bus"],"by bus","by + 交通手段は、冠詞なしです。"],
+   ["I need ____ advice.",["some","an","a","many"],"some","advice は数えられない名詞です。a / an は付けられません。"],
+   ["____ sun rises in the east.",["The","A","An","(no article)"],"The","世界に1つしかないものは the です。"]]}
+
 };
-var TL=["pas","con","rel"];
+var TL=["pas","con","rel","pre","art"];
 function qs(k){return T[k].q.map(function(x){return{q:x[0],o:shuf(x[1]),a:x[2],e:x[3],l:"en"}})}
 A.egt=function(v){if(T[v]){U.eg=v;U.q=null}};
 A.egq=function(v){startQ(shuf(qs(v)),"esg","en")};
 P.esg=function(){if(U.q&&U.q.mis==="esg")return'<h1>English grammar</h1><div class="row">'+btn("qagain","","← Back","g")+'</div>'+quizHTML();
  var k=U.eg&&T[U.eg]?U.eg:"pas",d=T[k];
- return'<h1>English grammar <span class="tag">Preview</span></h1><p class="sub">Three topics for upper-intermediate learners. Form, colour-coded examples, common mistakes and a short quiz.</p>'
+ return'<h1>English grammar <span class="tag">Preview</span></h1><p class="sub">Five topics for upper-intermediate learners. Form, colour-coded examples, common mistakes and a short quiz.</p>'
  +'<div class="row">'+TL.map(function(x){return btn("egt",x,T[x].n,k===x?"y":"g")}).join("")+'</div>'
  +'<div class="card"><h2>'+esc(d.n)+'</h2><p>'+esc(d.intro)+'</p>'+vtb(d.head,d.rows)+'</div>'
  +'<div class="card"><h2>Sentence analysis</h2><p class="mu">色と語の下の文字で、役割が分かります。</p>'+d.ex.map(E22.eSent).join("")+E22.eLegend()+'</div>'

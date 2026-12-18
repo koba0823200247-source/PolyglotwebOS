@@ -4,7 +4,7 @@ for(const w of [1280,390]){const c=await b.newContext({viewport:{width:w,height:
 await p.goto('file:///home/claude/poly/polyglot-os-v23.html');await p.waitForTimeout(300);
 const noh=async n=>ck(w+' '+n+' no hscroll',!(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth)));
 await p.evaluate(()=>{nav('esg');render()});
-for(const [k,nEx,nPairs] of [['pas',5,4],['con',5,4],['rel',4,4]]){
+for(const [k,nEx,nPairs] of [['pas',5,4],['con',5,4],['rel',4,4],['pre',5,6],['art',5,6]]){
  await p.click('[data-a=egt][data-v='+k+']');const body=await p.innerText('body');
  ck(w+' '+k+' examples',await p.locator('.sa-s').count()===nEx);
  ck(w+' '+k+' tables',await p.locator('table.tb').count()===2&&await p.locator('table.tb').nth(1).locator('tbody tr').count()===nPairs);
