@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();let bad=0;const ck=(n,c)=>{if(!c){bad++;console.log('FAIL',n)}else console.log('ok',n)};
+for(const w of [1280,390]){const c=await b.newContext({viewport:{width:w,height:900},reducedMotion:'reduce'});const p=await c.newPage();p.setDefaultTimeout(4000);const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.goto('file:///home/claude/poly/polyglot-os-v21.html');await p.waitForTimeout(300);
+const noh=async n=>ck(w+' '+n+' no hscroll',!(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth)));
+await p.evaluate(()=>{S.vids=[{id:'m9rk87XbqhY',title:'Testvideo',ch:'K',l:'de',lvl:'B2',date:td(),hasTs:true,sum:'s',vocab:[{w:'Alltag',ipa:'',lv:'B1',def:'daily life',tr:'everyday life',ja:'日常',t:5},{w:'Wohnung',ipa:'',lv:'A2',def:'flat',tr:'flat',ja:'住まい',t:9}],expr:[],gram:[],sents:[],ex:[],notes:'',done:false,res:null}];save();nav('yt');U.yv='m9rk87XbqhY';U.yt='vo';render()});
+ck(w+' video save buttons',await p.locator('[data-a=vsave]').count()===2);
+await p.click('[data-a=vsave][data-v="0"]');ck(w+' saved from video',await p.evaluate(()=>S.nw.length===1&&S.nw[0].w==='Alltag'&&S.nw[0].l==='de'&&/youtube\.com\/watch\?v=m9rk/.test(S.nw[0].u)&&S.nw[0].n===td()));
+ck(w+' button replaced by Saved',await p.locator('[data-a=vsave]').count()===1&&/Saved to My words/.test(await p.innerText('body')));await noh('video vocab');
+ck(w+' due count',await p.evaluate(()=>swDue()===1));
+await p.evaluate(()=>{nav('sw');render()});ck(w+' review card',/Review · 1 due/.test(await p.innerText('body'))&&!/Wohnung/.test(await p.innerText('body')));
+ck(w+' meaning hidden',!/日常/.test(await p.locator('.card').first().innerText()));
+await p.click('[data-a=swshow]');ck(w+' meaning shown',/日常/.test(await p.innerText('body')));await noh('review');
+await p.click('[data-a=swgr][data-v=g]');ck(w+' good -> box1, +2 days',await p.evaluate(()=>{var x=S.nw[0];var d=new Date();d.setDate(d.getDate()+2);return x.b===1&&x.n===d.toISOString().slice(0,10)}));
+ck(w+' nothing due',/Nothing due today/.test(await p.innerText('body'))&&await p.evaluate(()=>swDue()===0));
+await p.evaluate(()=>{S.nw[0].n=td();render()});await p.click('[data-a=swshow]');await p.click('[data-a=swgr][data-v=a]');
+ck(w+' again -> box0, due today',await p.evaluate(()=>S.nw[0].b===0&&S.nw[0].n===td()&&swDue()===1));
+ck(w+' persisted',await p.evaluate(()=>JSON.parse(localStorage.getItem(KEY)).nw[0].ls>0));
+ck(w+' old words without n are due',await p.evaluate(()=>{S.nw.push({w:'alt',ja:'古',l:'de',note:'',src:'',u:'https://x.de',d:'2026-12-01'});return swDue()===2}));
+ck(w+' no errors',errs.length===0);if(errs.length)console.log(errs.slice(0,3));await c.close()}
+console.log('bad',bad);await b.close()})();

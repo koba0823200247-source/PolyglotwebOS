@@ -39,3 +39,7 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v20: My words
 - News Lab lessons: "+ Save" next to each vocabulary item. New page "My words" (nav): list per language, remove, 10-question meaning quiz (needs 4+ words with different meanings). Stored in `S.nw` (included in backup export). Tested with mocks (tests/t20.js).
+
+## v21: video words and spaced review
+- Video Hub vocabulary: "+ Save" to My words.
+- My words: review card (Show meaning, Again / Good). Leitner boxes with gaps 1, 2, 4, 8, 16, 32 days; Again returns the word today. Due saved words are added to the due count (`dueAll`). Own scheduler, separate from the deck SRS. Tests: tests/t21.js (mock).
