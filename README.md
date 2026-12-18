@@ -31,3 +31,8 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 ## v18
 - 69 detailed German words: 5 AI-written example sentences each (was 3). Highlight patterns extended for separable verbs.
+
+## v19: Gemini import and News Lab
+- Video Hub: a card explains a Gemini Gem (instructions with copy button). The pasted Gemini answer (URL/TITLE/CHANNEL/LANGUAGE/TRANSCRIPT) is parsed and fed to the existing generator. Transcript accuracy depends on Gemini; there is no automatic Gemini-to-site transfer.
+- News Lab (preview): headlines from RSS feeds (tagesschau, DW, BBC, Guardian) read through the Parallel Search connector (`web_fetch`); lessons written by Claude from the article, never showing article text; web-search fallback; stale-feed warning. Needs claude.ai viewer capabilities `sample(webSearch)` and `mcp(Parallel Search/web_fetch)`.
+- Tested only with a mocked `claude.use` (tests/t19.js), not in the real viewer.
