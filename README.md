@@ -14,3 +14,8 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 - All example sentences and explanations are AI-written and not reviewed by a native speaker. Only 21 of 69 vocabulary entries were spot-checked against dictionaries (article, plural, forms, IPA).
 - Audio was never listened to. Claude voices (`claude.use("tts")`) and AI Lab (`claude.use("sample")`) work only inside the claude.ai Artifact viewer.
 - Never commit API keys.
+
+## v14 (visual learning prototype)
+- Vocabulary Plus entries: word network (from co/sy/an/rel), "not yet added" marker for the German definition, example count, 3 original SVG illustrations (Fortschritt, Entscheidung, Herausforderung).
+- Skills Lab (preview): reading structure map of the 51-sentence text, conversation flowchart, writing structure and exercises.
+- Fix: German Visual Lab overflowed sideways at 390 px (class `.vs` collision).

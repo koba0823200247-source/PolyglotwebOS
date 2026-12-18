@@ -1,7 +1,7 @@
 """Build dist/polyglot-os.html from src/. Run from the repository root: python3 tools/build.py"""
 import re, sys
 base = open('src/base/polyglot-os-v6.html', encoding='utf-8').read()
-order = ['v7.js','v8_fix.js','v8_listen.js','v8_visual.js','v9.js','v10_data.js','v10_data2.js','v10.js','v11.js','v12.js','v13.js']
+order = ['v7.js','v8_fix.js','v8_listen.js','v8_visual.js','v9.js','v10_data.js','v10_data2.js','v10.js','v11.js','v12.js','v13.js','v14.js']
 js = "".join(open('src/modules/'+f, encoding='utf-8').read()+"\n" for f in order)
 css = open('src/modules/v8.css', encoding='utf-8').read()
 assert base.count("\nrender();\n</script>") == 1
