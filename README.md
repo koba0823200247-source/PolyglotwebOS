@@ -53,3 +53,8 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 ## v24
 - German grammar g1 (tenses and mood), g2 (passive), g5 (infinitive constructions): colour-coded sentence analysis (6 sentences each) and role-labelling exercise, inserted before "Common mistakes". tests/t24.js; tests/t15.js now expects the exercise on g1 and g5.
 - English grammar topics extended with Prepositions (time, place, duration, deadline) and Articles (a / the / none): form table, 5 analysed examples, 6 wrong/right pairs, 8-question quiz each (tests/t23.js, 5 topics). AI-written, not reviewed by a native speaker.
+
+## v25: German Core, 4034 words
+- German > Core words replaced by the full frequency list of 4034 words (rank, part of speech and gender follow *A Frequency Dictionary of German*, Jones and Tschirner, Routledge 2006; all Japanese meanings, forms, topics and example sentences are original AI-written text, not from the book). Every word has at least 2 example sentences with Japanese translation and browser text-to-speech buttons (words and sentences, speed 0.75/1/1.25, repeat).
+- Modes: Browse (filters by band of 250, gender, part of speech, topic, status; search), Learn, Review (Leitner boxes, existing progress by rank is kept), Quiz (4 types). Detail view with topic tile (emoji, no photos), highlighted headword, related words.
+- Data: `src/modules/v25_data.js` (generated). Tests: `tests/t25.js` (functional, 390 and 1280 px). Not reviewed by a native speaker; audio never listened to; about 76 example sentences are reused across different words.
