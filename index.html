@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Ein Geschenk für dich</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--night:#3b1030;--snow:#fff4ee;--red:#e2374b;--ink:#3b1030}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(#2b0b2c,#7a2348 75%);color:var(--snow);font:500 17px/1.55 "Zen Maru Gothic",sans-serif;overflow-x:clip}
+h1,h2{font:400 clamp(32px,8vw,46px)/1.15 "Mochiy Pop One",sans-serif;margin:0;text-wrap:balance}
+button,a{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #ffd3c4;outline-offset:4px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 16px 0;overflow:hidden;position:relative}
+#intro{padding-top:9vh;z-index:2}#intro p{margin:12px 0 0}
+#flakes i{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,110vh)}}
+#gift{margin-top:auto;border:0;background:none;padding:0;cursor:pointer;width:min(82vw,360px);z-index:2;-webkit-tap-highlight-color:transparent}
+#gift svg{display:block;width:100%;overflow:visible}
+#gift .all{transform-origin:180px 330px;animation:wig 2.6s infinite}
+@keyframes wig{0%,70%,100%{transform:rotate(0)}76%,88%{transform:rotate(-3deg)}82%,94%{transform:rotate(3deg)}}
+#lid{transition:transform .8s cubic-bezier(.3,.7,.3,1),opacity .8s;transform-origin:180px 130px}
+#o:checked~#gift #lid{transform:translate(120px,-300px) rotate(50deg);opacity:0}
+#o:checked~#gift .all{animation:none}
+#o{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+#o:focus-visible~#gift{outline:3px solid #ffd3c4;outline-offset:4px}
+#o:checked~#intro{display:none}
+#gift{transition:opacity .4s .5s}
+#o:checked~#gift{position:absolute;bottom:0;opacity:0;pointer-events:none}
+.ground{position:absolute;inset:auto 0 0;height:90px;background:var(--snow);border-radius:50% 50% 0 0/40% 40% 0 0;transform:scaleX(1.25)}
+</style>
+<main id="stage">
+<input type="checkbox" id="o" aria-label="Geschenk öffnen">
+<div id="flakes" aria-hidden="true"><i style="left:0%;width:3px;height:3px;animation-duration:7s;animation-delay:-0.0s"></i><i style="left:37%;width:5px;height:5px;animation-duration:8s;animation-delay:-1.7s"></i><i style="left:74%;width:7px;height:7px;animation-duration:9s;animation-delay:-3.4s"></i><i style="left:11%;width:9px;height:9px;animation-duration:10s;animation-delay:-5.1s"></i><i style="left:48%;width:3px;height:3px;animation-duration:11s;animation-delay:-6.8s"></i><i style="left:85%;width:5px;height:5px;animation-duration:12s;animation-delay:-8.5s"></i><i style="left:22%;width:7px;height:7px;animation-duration:7s;animation-delay:-10.2s"></i><i style="left:59%;width:9px;height:9px;animation-duration:8s;animation-delay:-11.9s"></i><i style="left:96%;width:3px;height:3px;animation-duration:9s;animation-delay:-1.6s"></i><i style="left:33%;width:5px;height:5px;animation-duration:10s;animation-delay:-3.3s"></i><i style="left:70%;width:7px;height:7px;animation-duration:11s;animation-delay:-5.0s"></i><i style="left:7%;width:9px;height:9px;animation-duration:12s;animation-delay:-6.7s"></i><i style="left:44%;width:3px;height:3px;animation-duration:7s;animation-delay:-8.4s"></i><i style="left:81%;width:5px;height:5px;animation-duration:8s;animation-delay:-10.1s"></i><i style="left:18%;width:7px;height:7px;animation-duration:9s;animation-delay:-11.8s"></i><i style="left:55%;width:9px;height:9px;animation-duration:10s;animation-delay:-1.5s"></i><i style="left:92%;width:3px;height:3px;animation-duration:11s;animation-delay:-3.2s"></i><i style="left:29%;width:5px;height:5px;animation-duration:12s;animation-delay:-4.9s"></i><i style="left:66%;width:7px;height:7px;animation-duration:7s;animation-delay:-6.6s"></i><i style="left:3%;width:9px;height:9px;animation-duration:8s;animation-delay:-8.3s"></i><i style="left:40%;width:3px;height:3px;animation-duration:9s;animation-delay:-10.0s"></i><i style="left:77%;width:5px;height:5px;animation-duration:10s;animation-delay:-11.7s"></i><i style="left:14%;width:7px;height:7px;animation-duration:11s;animation-delay:-1.4s"></i><i style="left:51%;width:9px;height:9px;animation-duration:12s;animation-delay:-3.1s"></i><i style="left:88%;width:3px;height:3px;animation-duration:7s;animation-delay:-4.8s"></i><i style="left:25%;width:5px;height:5px;animation-duration:8s;animation-delay:-6.5s"></i></div>
+<div id="intro"><h1>Hier ist etwas für dich drin</h1><p>Tippe auf das Geschenk.</p></div>
+<label id="gift" for="o"><svg viewBox="0 0 360 350" aria-hidden="true"><defs><linearGradient id="g" x2="1"><stop stop-color="#f04a58"/><stop offset="1" stop-color="#c92745"/></linearGradient></defs>
+<ellipse cx="190" cy="332" rx="160" ry="14" fill="#d9b9bd"/>
+<g class="all"><path d="M48 150h264v166q0 14-14 14H62q-14 0-14-14z" fill="url(#g)"/><path d="M250 150h62v166q0 14-14 14h-48z" fill="#a81d3d" opacity=".55"/><path d="M48 150h264v16H48z" fill="#7d1433" opacity=".6"/><path d="M155 150h50v180h-50z" fill="#fff0e6"/><path d="M192 150h13v180h-13z" fill="#ecc9c0"/>
+<g id="lid"><rect x="32" y="102" width="296" height="54" rx="10" fill="#f25a66"/><path d="M250 102h68q10 0 10 10v34q0 10-10 10h-68z" fill="#c92745" opacity=".6"/><path d="M155 102h50v54h-50z" fill="#fff0e6"/><path d="M178 100C130 100 78 84 88 46c10-34 74-8 92 50z" fill="#fff0e6"/><path d="M182 100c48 0 100-16 90-54-10-34-74-8-92 50z" fill="#f7d9cf"/><path d="M168 90c-24-4-54-16-54-32 4-14 38 4 54 32zM192 90c24-4 54-16 54-32-4-14-38 4-54 32z" fill="#c98e8e"/><rect x="160" y="78" width="40" height="30" rx="12" fill="#fff"/></g></g></svg></label>
+<style>
+#card{display:none;z-index:3;width:min(100%,440px);margin:3vh 0 40px;background:var(--snow);color:var(--ink);border-radius:22px;padding:30px 24px 26px;box-shadow:0 14px 0 #23081f55;animation:rise .8s .6s both}
+#o:checked~#card{display:block}
+@keyframes rise{from{transform:translateY(45vh) scale(.5);opacity:0}}
+#card h2{font-size:clamp(30px,8vw,38px)}#card p{margin:12px 0}
+#card ol{text-align:left;margin:20px 0;padding:20px 0 0 26px;border-top:3px dashed #d9a9a9}#card li{margin:7px 0}
+#go{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:27px;background:#c92745;color:#fff;font-weight:700;text-decoration:none}
+#again{display:block;padding:10px;margin-top:8px;text-decoration:underline;cursor:pointer}
+</style>
+<section id="card"><h2>Frohe Weihnachten!</h2>
+<p>Ich schenke dir Anime-Abende mit Crunchyroll. Dein eigenes Profil wartet schon auf dich.</p>
+<ol><li>Öffne Crunchyroll mit dem Knopf unten.</li><li>Melde dich mit den Zugangsdaten an, die du von mir bekommst.</li><li>Wähle dein Profil und starte Folge 1.</li></ol>
+<a id="go" href="https://www.crunchyroll.com/login" target="_blank" rel="noopener">Zu Crunchyroll</a>
+<p id="note" role="status">Falls sich nichts öffnet, gib das im Browser ein:</p>
+<p><b style="user-select:all;-webkit-user-select:all;font-size:20px">crunchyroll.com/login</b></p>
+<label id="again" for="o">Noch einmal auspacken</label></section>
+<div class="ground" aria-hidden="true"></div>
+</main>
+<script>{const n=document.getElementById('note');
+document.getElementById('go').addEventListener('click',()=>{const u='https://www.crunchyroll.com/login',ok=()=>n.textContent='Nichts passiert? Die Adresse ist schon kopiert. Öffne deinen Browser und füge sie oben ein.';
+try{navigator.clipboard.writeText(u).then(ok,()=>{})}catch{}})}</script>
+</body></html>
