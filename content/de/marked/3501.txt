@@ -1,0 +1,250 @@
+3501|In der Geschichte {stiehlt} der Fuchs dem Bauern jede Nacht ein Huhn.|その話では、キツネが毎晩、農夫からニワトリを一羽盗む。
+3502|Das Kleid hat blaue und weiße {Streifen} und passt gut zu deinen Schuhen.|そのワンピースは青と白の縞模様で、あなたの靴によく合う。
+3503|Sie stellte dem Gast eine heiße {Tasse} Tee auf den Tisch.|彼女は客の前のテーブルに、熱いお茶の入ったカップを置いた。
+3504|Der alte {Teppich} im Flur ist schon an vielen Stellen abgenutzt.|廊下の古い絨毯は、もう何か所もすり切れている。
+3505|In dem Märchen schließt ein armer Müller einen Vertrag mit dem {Teufel}.|その童話では、貧しい粉屋が悪魔と契約を結ぶ。
+3506|Alle {überflüssigen} Dateien auf dem Computer sollten gelöscht werden.|パソコンの中の余計なファイルは、すべて削除したほうがいい。
+3507|Vor dem Start des Flugzeugs findet eine gründliche {Überprüfung} statt.|飛行機の離陸前には、念入りな点検が行われる。
+3508|Mit Kameras wird der Eingang des Gebäudes rund um die Uhr {überwacht}.|建物の入り口は、カメラで二十四時間監視されている。
+3509|Im Winter {überzieht} Eis jeden Morgen die Fenster unseres Autos.|冬になると、毎朝うちの車の窓が氷で覆われる。
+3510|Die Anlage kann Sonnenlicht in Strom {umwandeln}.|その設備は、太陽光を電気に変換できる。
+3511|Der Wind ist {unsichtbar}, aber man spürt ihn auf der Haut.|風は目に見えないが、肌で感じることができる。
+3512|Was du da sagst, ist doch völliger {Unsinn}!|君の言っていることは、まったくのナンセンスだよ。
+3513|Ich habe die Suppe gekocht, und {unterdessen} hat er den Tisch gedeckt.|私がスープを作っているあいだに、彼がテーブルの用意をした。
+3514|Die Zusage ist {verbindlich}, du kannst dich also auf sie verlassen.|その承諾には拘束力があるので、それを当てにしていい。
+3515|Für Autos gilt in der ganzen Innenstadt ein {Verbot}.|市の中心部全域で、自動車の通行は禁止されている。
+3516|Als alle ihn ansahen, wurde er ganz {verlegen} und schwieg.|みんなに見つめられて、彼はすっかり気まずくなり、黙ってしまった。
+3517|Das ist nur eine {Vermutung}, einen Beweis haben wir noch nicht.|それはただの推測で、証拠はまだない。
+3518|Zur {Versammlung} kamen mehr als dreihundert Bürger aus dem ganzen Dorf.|集会には、村じゅうから三百人以上の住民が集まった。
+3519|Das Paket wird {voraussichtlich} am Mittwoch bei Ihnen ankommen.|荷物は、水曜日にお手元に届く見込みです。
+3520|Meine Mutter hängt die nasse {Wäsche} im Garten auf.|母は濡れた洗濯物を庭に干す。
+3521|Das Auto steht seit drei Tagen in der {Werkstatt}.|その車は、三日前から修理工場に入っている。
+3522|Die neue {Wirtschaftspolitik} soll kleine Betriebe stärker unterstützen.|新しい経済政策は、小さな事業所をもっと強く支援することを目指している。
+3523|{Wovon} hast du letzte Nacht eigentlich geträumt?|ゆうべ、いったい何の夢を見たの?
+3524|In der Garage steht noch viel altes {Zeug} von meinem Vater.|ガレージには、父の古い物がまだたくさん置いてある。
+3525|Die beiden Brüder sind sehr nett {zueinander}, obwohl sie sich oft streiten.|その兄弟は、よく言い争うけれど、互いにとても優しい。
+3526|Ich habe mir beim heißen Tee die {Zunge} verbrannt.|熱いお茶で、舌をやけどした。
+3527|Wir wollen heute noch dreißig Kilometer {zurücklegen}, bevor es dunkel wird.|私たちは暗くなる前に、今日のうちにあと30キロ進みたい。
+3528|Er hat gestern bei der Firma {zugesagt} und fängt im März an.|彼は昨日その会社に承諾の返事をして、三月から働き始める。
+3529|Die Studenten sollen bis Freitag eine Liste der wichtigsten Bücher {zusammenstellen}.|学生たちは、金曜日までに主要な本のリストをまとめなければならない。
+3530|Er hat nichts aus {Zwang} getan, sondern aus eigenem Willen.|彼は強制されて何かをしたのではなく、自分の意志でやった。
+3531|Wenn man so lange arbeitet, wird man {zwangsläufig} müde.|そんなに長く働けば、必然的に疲れてしまう。
+3532|{Abschließend} möchte ich allen Helfern herzlich danken.|最後に、手伝ってくれたみなさんに心から感謝します。
+3533|Zwischen den Vorlesungen lese ich {zwischendurch} ein paar Seiten in meinem Roman.|私は講義の合間に、小説を数ページ読む。
+3534|Sie konnte den Blick nicht {abwenden} und starrte auf das Bild.|彼女は目をそらすことができず、その絵をじっと見つめていた。
+3535|Er ist {anscheinend} krank, denn er ist schon drei Tage nicht gekommen.|彼はもう三日も来ていないので、どうやら病気らしい。
+3536|Die Stadt möchte neue Firmen in der Nähe des Bahnhofs {ansiedeln}.|市は、駅の近くに新しい会社を誘致したいと考えている。
+3537|Der Arzt hat mir ein {Antibiotikum} gegen die Entzündung verschrieben.|医者は私に、炎症のための抗生物質を処方した。
+3538|Die {Anweisung} des Chefs war klar: Alle Rechnungen müssen heute noch raus.|上司の指示ははっきりしていた。請求書は全部、今日中に出すこと。
+3539|Zum Vorstellungsgespräch trug er einen dunklen {Anzug} und eine blaue Krawatte.|面接のとき、彼は暗い色のスーツに青いネクタイを着ていた。
+3540|Die {Architektur} der Altstadt zieht jedes Jahr viele Touristen an.|旧市街の建築は、毎年多くの観光客を引きつける。
+3541|Jedes {Atom} besteht aus einem Kern und einer Hülle.|どの原子も、核と殻からできている。
+3542|Sie müssen die Quittung gut {aufbewahren}, falls Sie etwas umtauschen wollen.|交換したくなったときのために、レシートは大切に保管してください。
+3543|Sie trug einen {auffälligen} roten Hut und fiel überall auf.|彼女は目立つ赤い帽子をかぶっていて、どこでも人目を引いた。
+3544|Er ging {aufrecht} durch die Menge, obwohl er sehr müde war.|彼はとても疲れていたのに、背筋を伸ばして人ごみの中を歩いた。
+3545|Der Lehrer bat die Klasse, das Buch auf Seite zwölf {aufzuschlagen}.|先生は、クラスに12ページを開くように言った。
+3546|Der {Aufstieg} zur Hütte dauert etwa drei Stunden.|山小屋までの登りは、約三時間かかる。
+3547|Am Freitag machen wir mit der ganzen Klasse einen {Ausflug} in den Wald.|金曜日に、私たちはクラス全員で森へ遠足に行く。
+3548|Der {Ausgang} des Spiels war bis zur letzten Minute offen.|試合の結末は、最後の一分までわからなかった。
+3549|Die {Ausstattung} des Hotelzimmers war einfach, aber sehr sauber.|ホテルの部屋の設備は簡素だったが、とても清潔だった。
+3550|Die Forscher wollen die Daten bis nächste Woche {auswerten}.|研究者たちは、来週までにそのデータを分析するつもりだ。
+3551|Der {Bayer} bestellte zum Frühstück eine Weißwurst und eine Brezel.|そのバイエルン人は、朝食に白ソーセージとブレッツェルを注文した。
+3552|Die {Bearbeitung} Ihres Antrags dauert in der Regel zwei Wochen.|お申し込みの処理には、通常二週間かかります。
+3553|Die Musik hat den ganzen Abend den kleinen Platz {belebt}.|音楽が、その晩ずっと小さな広場を活気づけていた。
+3554|Beide Eltern sind {berufstätig}, deshalb geht das Kind in die Kita.|両親ともに仕事をしているので、その子は保育園に通っている。
+3555|Wir müssen noch schnell Brot und Milch {beschaffen}, bevor die Gäste kommen.|客が来る前に、パンと牛乳を急いで調達しなければならない。
+3556|Eine {Besonderheit} dieser Stadt ist ihre große alte Bibliothek.|この町の特色の一つは、大きくて古い図書館だ。
+3557|Dein Vorschlag kommt für uns ernsthaft in {Betracht}.|君の提案は、私たちにとって真剣に検討に値する。
+3558|Sie studiert {Biologie} und will später mit Tieren arbeiten.|彼女は生物学を専攻していて、将来は動物と関わる仕事がしたいと思っている。
+3559|Das kleine Mädchen hat {blonde} Haare und blaue Augen.|その小さな女の子は、金髪で青い目をしている。
+3560|Die {Breite} der Straße reicht nicht für zwei Lastwagen.|その道の幅は、トラック二台がすれ違うには足りない。
+3561|Zum Frühstück esse ich Brot mit {Butter} und Honig.|朝食には、バターとはちみつをつけたパンを食べる。
+3562|Der junge {Champion} wurde bei der Rückkehr von Hunderten Fans empfangen.|若いチャンピオンは、帰国したとき何百人ものファンに迎えられた。
+3563|Eine stärkere {Differenzierung} der Angebote wäre für die Kunden sinnvoll.|サービスをもっと細かく区別することは、客にとって意味があるだろう。
+3564|Der {Dirigent} hob den Stab, und im Saal wurde es still.|指揮者がタクトを上げると、ホールは静かになった。
+3565|Die Regierung hat {drastische} Maßnahmen gegen die Preissteigerung beschlossen.|政府は、物価上昇に対して思い切った対策を決めた。
+3566|Als er den Schrei hörte, {eilte} er sofort in die Küche.|悲鳴を聞くと、彼はすぐに台所へ駆けつけた。
+3567|Er hat endlich {eingesehen}, dass er den Fehler selbst gemacht hat.|彼はやっと、その間違いが自分のせいだと納得した。
+3568|Die Straße führte uns durch {endlose} Felder und kleine Dörfer.|その道は、果てしない畑と小さな村々のあいだを通っていた。
+3569|Die {Entdeckung} des Medikaments hat vielen Menschen das Leben gerettet.|その薬の発見は、多くの人の命を救った。
+3570|Im Frühling {entfaltet} der Baum seine ersten Blätter.|春になると、その木は最初の葉を広げる。
+3571|Die {Erfindung} des Buchdrucks veränderte die Welt grundlegend.|活版印刷の発明は、世界を根本から変えた。
+3572|Das Buch ist leider nur noch gebraucht {erhältlich}.|その本は、残念ながら古本でしか手に入らない。
+3573|Wir {erhoffen} uns von dem Gespräch eine schnelle Lösung.|私たちは、その話し合いで早く解決することを期待している。
+3574|Das Land hat im letzten Jahr große Verluste {erlitten}.|その国は去年、大きな損失を被った。
+3575|Als {Ersatz} für das zerbrochene Glas bekam sie ein neues.|割れたグラスの代わりに、彼女は新しいのをもらった。
+3576|Das hat sie nicht {explizit} gesagt, aber ich habe es verstanden.|彼女ははっきりとは言わなかったが、私にはわかった。
+3577|Für diese Frage brauchen wir {fachliche} Hilfe von einem Experten.|この問題には、専門家による専門的な助けが必要だ。
+3578|Die Polizei konnte den Mann kurz nach dem Überfall {festnehmen}.|警察は、襲撃の直後にその男を逮捕することができた。
+3579|Die {Feuerwehr} war schon nach fünf Minuten am Haus.|消防隊は、わずか五分で家に到着した。
+3580|Das Kind hat hohes {Fieber} und muss im Bett bleiben.|その子は高い熱があって、寝ていなければならない。
+3581|Der Hund {fixierte} die Katze und bewegte sich nicht.|犬は猫をじっと見つめて、動かなかった。
+3582|Die {Fluggesellschaft} hat alle Flüge wegen des Sturms abgesagt.|その航空会社は、嵐のためすべての便を欠航にした。
+3583|Seine {fotografische} Arbeit wurde in mehreren Zeitungen gelobt.|彼の写真の作品は、いくつもの新聞で称賛された。
+3584|Die Behörde hat das Gelände für Besucher wieder {freigegeben}.|当局は、その敷地を再び見学者に開放した。
+3585|Für die Ausstellung des Ausweises muss man eine {Gebühr} bezahlen.|身分証の発行には、手数料を払わなければならない。
+3586|Der {Geheimdienst} wusste schon lange von dem Plan.|諜報機関は、その計画をずっと前から知っていた。
+3587|Der {Generalsekretär} der Organisation hielt eine kurze Rede.|その組織の事務総長は、短い演説をした。
+3588|Sein {Gepäck} kam leider erst einen Tag nach ihm am Flughafen an.|彼の荷物は、残念ながら彼より一日遅れて空港に着いた。
+3589|Im Dorf ging ein {Gerücht} um, die Bäckerei würde bald schließen.|村では、パン屋がもうすぐ閉まるという噂が広まっていた。
+3590|Der {Gesetzgeber} hat die Regeln für Mieter deutlich verbessert.|立法者は、借り手に関する規則を大きく改善した。
+3591|Verteile die Soße bitte {gleichmäßig} auf dem Teig.|ソースを、生地の上に均等に広げてください。
+3592|Die Stadt war {gleichsam} über Nacht zu einem Zentrum der Kunst geworden.|その町は、いわば一夜にして芸術の中心になった。
+3593|Die klare {Gliederung} des Textes macht das Lesen leichter.|文章の明確な構成が、読みやすさを高めている。
+3594|Auf dem {Grab} ihrer Großmutter wachsen jedes Jahr Rosen.|祖母の墓には、毎年バラが咲く。
+3595|Der {Grenzwert} für die Belastung der Luft wurde heute deutlich überschritten.|大気汚染の限界値は、今日大きく超えられた。
+3596|Das {Handwerk} hat in unserer Gegend noch eine lange Tradition.|私たちの地域には、手工業にまだ長い伝統がある。
+3597|Ich {hasse} es, früh am Morgen aufstehen zu müssen.|私は、朝早く起きなければならないのが大嫌いだ。
+3598|Schreib bitte deinen Namen auf das {Heft}, bevor du es abgibst.|提出する前に、ノートに名前を書いてね。
+3599|Ohne die vielen {Helfer} hätten wir das Fest nicht organisieren können.|たくさんの手伝いの人がいなければ、私たちはお祭りを準備できなかった。
+3600|Das Medikament kann bei manchen Menschen Müdigkeit {hervorrufen}.|その薬は、人によっては眠気を引き起こすことがある。
+3601|Er musste die Niederlage ohne Widerspruch {hinnehmen}.|彼は、その敗北を黙って受け入れなければならなかった。
+3602|Die beiden Zwillinge sehen fast {identisch} aus.|その双子は、ほとんど同じに見える。
+3603|Das Parken auf dem Gehweg ist {illegal} und kostet Geld.|歩道への駐車は違法で、罰金がかかる。
+3604|Die {industrielle} Produktion wächst in diesem Jahr langsamer.|今年、工業生産の伸びはゆるやかだ。
+3605|Die künstliche {Intelligenz} verändert viele Berufe sehr schnell.|人工知能は、多くの職業を急速に変えている。
+3606|Es ist noch offen, {inwieweit} die Pläne tatsächlich umgesetzt werden.|その計画がどの程度まで実際に実行されるかは、まだわからない。
+3607|Der {Jäger} wartete im Morgengrauen auf einen Hirsch.|猟師は、夜明けの薄明かりの中でシカを待っていた。
+3608|Ohne {jegliche} Vorbereitung ging er in die Prüfung.|彼はまったく準備をせずに、試験に臨んだ。
+3609|Zum Abendessen gab es Fleisch, Gemüse und gekochte {Kartoffeln}.|夕食は、肉と野菜とゆでたジャガイモだった。
+3610|Auf dem Markt kaufen wir immer ein Stück {Käse} vom Bauern.|私たちは、市場でいつも農家から一切れのチーズを買う。
+3611|Der warme {Klang} der Geige füllte den ganzen Raum.|バイオリンの温かい音色が、部屋いっぱいに広がった。
+3612|Das Telefon {klingelte} mitten in der Nacht.|真夜中に、電話が鳴った。
+3613|Der Journalist wollte die Entscheidung nicht {kommentieren}.|記者は、その決定についてコメントしたがらなかった。
+3614|Nach langen Verhandlungen fanden die beiden Seiten einen {Kompromiss}.|長い交渉のあと、双方は妥協点を見つけた。
+3615|Die {Königin} begrüßte die Gäste mit einem freundlichen Lächeln.|女王は、やさしい微笑みで客を迎えた。
+3616|Die {Konstruktion} der Brücke wurde von einem jungen Team entwickelt.|その橋の設計は、若いチームによって作られた。
+3617|Der {Kreislauf} des Wassers beginnt mit dem Regen und endet im Meer.|水の循環は、雨から始まって海で終わる。
+3618|Das Kind rollte die {Kugel} über den Boden zu seinem Bruder.|その子は、球を床の上で兄のほうへ転がした。
+3619|Jeden Morgen melkt der Bauer seine {Kühe} auf der Weide.|農夫は毎朝、牧草地で乳牛の乳しぼりをする。
+3620|Die Äpfel müssen kühl und dunkel {gelagert} werden.|リンゴは、涼しくて暗い場所で保管しなければならない。
+3621|Die {Leiche} wurde am Ufer des Flusses gefunden.|遺体は、川岸で発見された。
+3622|Mit großer {Leidenschaft} spielt er seit vielen Jahren Klavier.|彼は、大きな情熱をもって何年もピアノを弾いている。
+3623|Die {Leistungsfähigkeit} des Computers hat sich stark verbessert.|そのコンピューターの性能は、大きく向上した。
+3624|Die {Lieferung} der Möbel erfolgt am Donnerstag zwischen acht und zwölf Uhr.|家具の配達は、木曜日の八時から十二時のあいだに行われる。
+3625|Unser Verein spielt jetzt in der zweiten {Liga}.|うちのクラブは、今は二部リーグで戦っている。
+3626|Der Winter war in diesem Jahr sehr {mild}, und es fiel kaum Schnee.|今年の冬はとても穏やかで、ほとんど雪が降らなかった。
+3627|In der Tablette sind fünfhundert {Milligramm} des Wirkstoffs enthalten.|その錠剤には、有効成分が500ミリグラム含まれている。
+3628|Der Verein sucht dringend {Nachwuchs} für die Jugendmannschaft.|そのクラブは、ユースチームのための若い人材を切実に探している。
+3629|Ein kalter Wind blies ihm in den {Nacken}.|冷たい風が、彼のうなじに吹きつけた。
+3630|Für {Olympia} haben sich über zweihundert Länder angemeldet.|オリンピックには、200以上の国が参加を申し込んだ。
+3631|Der Athlet gewann bei den {olympischen} Spielen eine Silbermedaille.|その選手は、オリンピック競技大会で銀メダルを取った。
+3632|Der {Palästinenser} erzählte uns von seiner Kindheit in der Altstadt.|そのパレスチナ人の男性は、旧市街で過ごした子ども時代について話してくれた。
+3633|Auf dem {Parteitag} wurde der neue Vorsitzende gewählt.|党大会で、新しい党首が選ばれた。
+3634|Zu meiner {Party} am Samstag kommen etwa zwanzig Leute.|土曜日の私のパーティーには、二十人ほどが来る。
+3635|Die Straße bleibt wegen der Bauarbeiten {permanent} gesperrt.|その道は、工事のため恒久的に通行止めになっている。
+3636|Sie {plädiert} dafür, mehr Geld in die Schulen zu stecken.|彼女は、学校にもっと多くのお金を投じるべきだと訴えている。
+3637|Die Erde ist der einzige {Planet}, auf dem wir Leben kennen.|地球は、私たちが生命を知っている唯一の惑星だ。
+3638|Der {Priester} sprach am Ende der Messe einen Segen.|司祭は、ミサの終わりに祝福の言葉を述べた。
+3639|Die {Problematik} der Müllentsorgung betrifft die ganze Region.|ごみ処理の問題点は、その地域全体に関わる。
+3640|Im Wald {rauschte} der Wind in den hohen Bäumen.|森の中で、風が高い木々のあいだでざわめいた。
+3641|Er war {regelrecht} erschrocken, als er das Ergebnis sah.|彼は結果を見て、まるで本当に飛び上がるほど驚いた。
+3642|Morgen soll es den ganzen Tag {regnen}, also nehmen wir einen Schirm mit.|明日は一日中雨が降るそうなので、傘を持っていこう。
+3643|Die {Rezession} führte dazu, dass viele Menschen ihre Arbeit verloren.|景気後退のせいで、多くの人が仕事を失った。
+3644|Auf dem nassen Laub ist er {gerutscht} und hingefallen.|濡れた落ち葉の上で、彼は足をとられて滑った。
+3645|Im {Salon} der alten Villa standen Sofas aus dem neunzehnten Jahrhundert.|古い邸宅の応接間には、19世紀のソファが置かれていた。
+3646|Die {Schauspielerin} erhielt für ihre Rolle einen wichtigen Preis.|その女優は、その役で大きな賞を受けた。
+3647|Während der {Schwangerschaft} sollte man regelmäßig zum Arzt gehen.|妊娠中は、定期的に医者に通ったほうがいい。
+3648|Der {Schweiß} lief ihm über die Stirn, als er die Treppe hinaufstieg.|階段をのぼるとき、彼の額を汗が流れた。
+3649|Sie {seufzte} und schloss das schwere Buch.|彼女はため息をついて、重い本を閉じた。
+3650|Auf einer {Skala} von eins bis zehn gebe ich dem Film eine acht.|一から十までの尺度で、私はその映画に八をつける。
+3651|Die {sowjetische} Raumfahrt hatte in den sechziger Jahren große Erfolge.|ソ連の宇宙開発は、1960年代に大きな成功を収めた。
+3652|Schreiben Sie Ihren Namen bitte in die erste {Spalte} der Tabelle.|表の最初の欄に、お名前を書いてください。
+3653|Das {Spektrum} der Angebote reicht von Kursen für Kinder bis zu Kursen für Senioren.|提供される内容の幅は、子ども向けの講座から高齢者向けの講座にまで及ぶ。
+3654|Die Firma hat sich auf Fahrräder für Kinder {spezialisiert}.|その会社は、子ども用の自転車に特化している。
+3655|Nach dem Training war der Unterschied schon {spürbar}.|トレーニングのあと、違いはもう感じ取れるほどだった。
+3656|Vor Schreck stand er {starr} an der Tür und sagte kein Wort.|驚きのあまり、彼はドアのところでこわばって、一言も言えなかった。
+3657|Die {Steckdose} neben dem Bett funktioniert nicht mehr.|ベッドの横のコンセントが、もう使えない。
+3658|Die {steuerlichen} Vorteile dieser Anlage sind für uns sehr wichtig.|この投資の税制上の利点は、私たちにはとても重要だ。
+3659|Nach dem langen Flug wollte er sich im Hotel auf dem Bett {strecken}.|長い飛行のあと、彼はホテルのベッドで体を伸ばしたかった。
+3660|Der Lehrer schrieb die neuen Wörter mit Kreide an die {Tafel}.|先生は新しい単語を、チョークで黒板に書いた。
+3661|Sie schreibt jeden Abend ein paar Zeilen in ihr {Tagebuch}.|彼女は毎晩、日記に数行を書く。
+3662|Der Junge hat ein großes {Talent} für Mathematik.|その少年には、数学の大きな才能がある。
+3663|Der Zug fuhr in einem hohen {Tempo} durch die Landschaft.|列車は、速いスピードで風景の中を走り抜けた。
+3664|Die Pilze sind giftig und können {tödlich} sein.|そのキノコは有毒で、致命的になることがある。
+3665|Zum Abschied {umarmte} sie ihre Freundin lange.|別れ際、彼女は友だちを長く抱きしめた。
+3666|Eine innere {Unruhe} hielt ihn die ganze Nacht wach.|胸の落ち着かなさが、彼を一晩じゅう眠らせなかった。
+3667|Ohne deine {Unterschrift} ist der Antrag nicht gültig.|あなたの署名がなければ、その申請は無効だ。
+3668|Die Rednerin wollte ihre Aussage mit einem Beispiel {unterstreichen}.|講演者は、自分の発言を例で強調したかった。
+3669|Die Lage ist seit Wochen {unverändert}, und niemand weiß, wie es weitergeht.|状況は何週間も変わらないままで、この先どうなるのか誰にもわからない。
+3670|Bitte melden Sie sich {unverzüglich}, wenn Sie das Dokument erhalten haben.|その書類を受け取ったら、直ちにご連絡ください。
+3671|Es ist {unwahrscheinlich}, dass er nach so langer Zeit noch anruft.|そんなに長い時間がたったあとで彼が電話してくるとは、ありそうもない。
+3672|Der {Ursprung} des Flusses liegt hoch oben in den Bergen.|その川の源は、高い山の上にある。
+3673|Das {Verbrechen} geschah mitten am Tag in einer belebten Straße.|その犯罪は、昼間ににぎやかな通りで起きた。
+3674|Wenn man sich nicht um das Haus kümmert, {verfällt} es mit der Zeit.|家の手入れをしないと、時とともに朽ちていく。
+3675|Es war mir ein {Vergnügen}, Sie heute Abend kennenzulernen.|今晩あなたとお知り合いになれて、嬉しく思います。
+3676|Die {Verhaltensweise} der Tiere ändert sich mit den Jahreszeiten.|動物の行動様式は、季節とともに変わる。
+3677|Der {Vermieter} hat uns die Miete für den nächsten Monat erlassen.|大家さんは、来月の家賃を免除してくれた。
+3678|Wir wollen den Verbrauch an Strom im Haus deutlich {vermindern}.|私たちは、家の電気の使用量をはっきりと減らしたい。
+3679|In der Stille konnte er ein leises Klopfen {vernehmen}.|静けさの中で、彼はかすかなノックの音を聞き取った。
+3680|Man sollte in dieser Lage auf die {Vernunft} hören und nicht auf die Wut.|こういう状況では、怒りではなく理性に従うべきだ。
+3681|Die {Verordnung} tritt zu Beginn des nächsten Jahres in Kraft.|その規則は、来年の初めに施行される。
+3682|Die Regierung will die Regeln für den Verkehr in der Stadt {verschärfen}.|政府は、市内の交通に関する規則を厳しくしようとしている。
+3683|Die {vertraglichen} Pflichten gelten für beide Seiten.|契約上の義務は、双方に適用される。
+3684|Am Ufer des Sees steht eine weiße {Villa} mit einem großen Garten.|湖畔には、大きな庭のある白い邸宅が建っている。
+3685|Am {Vormittag} gehe ich zur Arbeit, und am Nachmittag habe ich frei.|午前中は仕事に行って、午後は休みだ。
+3686|Das neue Modell ist {weitaus} besser als das alte.|新しい型は、古いものよりはるかに優れている。
+3687|Im {Wohnzimmer} steht ein großes Sofa, und an der Wand hängen Fotos.|居間には大きなソファがあり、壁には写真が掛かっている。
+3688|{Woran} denkst du gerade, wenn du so aus dem Fenster schaust?|そうやって窓の外を見ているとき、何のことを考えているの?
+3689|Die {Zerstörung} der Stadt im Krieg war fast vollständig.|戦争によるその町の破壊は、ほぼ完全だった。
+3690|Wenn der {Zinssatz} steigt, wird ein Kredit für Familien teurer.|金利が上がると、家族にとってローンの負担が重くなる。
+3691|Für das Medikament fehlt noch die {Zulassung} der Behörde.|その薬には、まだ当局の認可が下りていない。
+3692|Du musst mir das Buch bis Montag {zurückgeben}.|その本を、月曜日までに私に返してね。
+3693|Die {Zusammensetzung} der Farbe ist ein Geheimnis der Firma.|その塗料の組成は、会社の秘密だ。
+3694|Die {Abschreibung} der Maschinen wird über zehn Jahre verteilt.|機械の減価償却は、十年にわたって配分される。
+3695|Die Erde dreht sich um ihre eigene {Achse}.|地球は、自分の軸を中心に回っている。
+3696|Die {amtliche} Bekanntmachung hängt am Eingang des Rathauses.|役所の公式な告示は、市庁舎の入り口に掲示されている。
+3697|{Anstelle} von Kaffee trinkt er seit Jahren nur noch Tee.|彼は何年も前から、コーヒーの代わりに紅茶だけを飲んでいる。
+3698|Die {Anwesenheit} der Eltern beim Gespräch ist erwünscht.|面談への保護者の出席が望まれている。
+3699|Sie hat wütend den Hörer {aufgelegt}, ohne sich zu verabschieden.|彼女は怒って、さよならも言わずに受話器を置いた。
+3700|Vor der Prüfung war die {Aufregung} bei allen Schülern groß.|試験の前、生徒たちはみな大変緊張していた。
+3701|Er hat das Fenster {aufgerissen} und rief den Kindern etwas zu.|彼は窓を勢いよく開けて、子どもたちに何かを叫んだ。
+3702|Nach dem Sturz konnte er sich nur mit Hilfe der Schwester wieder {aufrichten}.|転んだあと、彼は妹の助けを借りてやっと起き上がることができた。
+3703|Der Verkäufer will im Schaufenster neue Schuhe {auslegen}.|店員は、ショーウィンドウに新しい靴を並べるつもりだ。
+3704|Das Konzert war eine {außergewöhnliche} Erfahrung für uns alle.|そのコンサートは、私たち全員にとって並外れた体験だった。
+3705|Auf der {Autobahn} gab es am Freitagabend einen langen Stau.|金曜の夜、高速道路では長い渋滞が起きた。
+3706|Die {Batterie} der Fernbedienung ist leer, wir brauchen eine neue.|リモコンの電池が切れたので、新しいのが必要だ。
+3707|Dieses Treffen war für die Zukunft der Firma sehr {bedeutsam}.|この会合は、会社の将来にとって非常に重要だった。
+3708|Wir haben in {belgischer} Schokolade gebadete Erdbeeren probiert.|私たちは、ベルギー産のチョコレートをかけたイチゴを味見した。
+3709|Sie wurde ganz {blass}, als sie die Nachricht hörte.|その知らせを聞いて、彼女は顔がすっかり青白くなった。
+3710|Der Trainer {brüllte} so laut, dass man ihn am anderen Ende des Platzes hörte.|コーチは、競技場の反対側まで聞こえるほどの大声で怒鳴った。
+3711|Nach dem Fest herrschte in der Küche das totale {Chaos}.|パーティーのあと、台所は完全な混乱状態だった。
+3712|Unsere {Chefin} hat entschieden, dass wir freitags früher gehen dürfen.|うちの女性の上司が、金曜日は早く帰ってよいと決めた。
+3713|Der kleine {Chip} im Handy speichert alle Daten.|携帯電話の中の小さなチップが、すべてのデータを保存している。
+3714|Der {Chor} probt jeden Mittwochabend im Gemeindehaus.|その合唱団は、毎週水曜の夜に公民館で練習している。
+3715|Das {Design} des neuen Stuhls ist modern und trotzdem bequem.|新しい椅子のデザインは、現代的でありながら座り心地もよい。
+3716|Der {Dolmetscher} übersetzte jeden Satz des Ministers sofort ins Englische.|通訳は、大臣の言葉を一文ずつ、すぐに英語に訳した。
+3717|Im {Durchschnitt} gehen die Schüler zehn Jahre zur Schule.|平均すると、生徒たちは十年間学校に通う。
+3718|Der Plan soll bis zum Ende konsequent {durchgezogen} werden.|その計画は、最後まで一貫してやり抜かれることになっている。
+3719|Das alte {Ehepaar} geht jeden Abend Hand in Hand spazieren.|その年配の夫婦は、毎晩手をつないで散歩に出かける。
+3720|Der {Einbruch} in das Haus wurde erst am nächsten Morgen entdeckt.|その家への侵入は、翌朝になってやっと発覚した。
+3721|Er hat die Kassette in das Gerät {eingelegt} und auf Start gedrückt.|彼はカセットを機械に入れて、スタートを押した。
+3722|Der {Eintritt} zum Konzert kostet für Studenten nur fünf Euro.|コンサートの入場料は、学生ならたった5ユーロだ。
+3723|Die {elementaren} Regeln der Grammatik lernt man in der ersten Stunde.|文法の基本的な規則は、最初の授業で学ぶ。
+3724|Nach dem Stress im Büro brauche ich dringend ein paar Tage {Erholung}.|職場でのストレスのあとで、私は数日の休養がどうしても必要だ。
+3725|Die Regierung hat ein neues Gesetz zum Schutz der Natur {erlassen}.|政府は、自然保護に関する新しい法律を公布した。
+3726|Viele junge {Europäer} verbringen ein Jahr im Ausland.|多くの若いヨーロッパ人が、一年間を外国で過ごす。
+3727|Die {Fabrik} am Stadtrand stellt Möbel aus Holz her.|町のはずれの工場は、木製の家具を作っている。
+3728|Er warf nur einen {flüchtigen} Blick auf den Brief und legte ihn zur Seite.|彼はその手紙にざっと目を通しただけで、脇に置いた。
+3729|Die Touristen {fotografierten} den Dom aus allen Richtungen.|観光客たちは、大聖堂をあらゆる角度から写真に撮っていた。
+3730|Aus {Furcht} vor dem Hund ging sie auf die andere Straßenseite.|犬が怖くて、彼女は道の反対側へ移った。
+3731|Das Gebäude wurde bei dem Brand {gänzlich} zerstört.|その建物は、火事で完全に壊された。
+3732|Mit viel {Geduld} brachte er dem Kind das Schwimmen bei.|彼は、たいへん辛抱強くその子に水泳を教えた。
+3733|Der alte {General} erzählte von den Schlachten seiner Jugend.|年老いた将軍は、若いころの戦いについて語った。
+3734|Sie studiert {Germanistik} und möchte später in einem Verlag arbeiten.|彼女はドイツ文学・言語学を学んでいて、将来は出版社で働きたいと思っている。
+3735|{Gestatten} Sie, dass ich mich kurz vorstelle: Mein Name ist Weber.|ちょっと自己紹介させてください。私はウェーバーといいます。
+3736|Zum Essen bestellte sie ein kaltes {Getränk} mit Zitrone.|食事に合わせて、彼女はレモン入りの冷たい飲み物を注文した。
+3737|Der Jäger legte das {Gewehr} neben die Tür.|猟師は、銃をドアの脇に置いた。
+3738|Nach der langen Wanderung taten ihr alle {Glieder} weh.|長いハイキングのあと、彼女は手足の節々がみな痛かった。
+3739|Der {Graf} lebte allein in dem großen Schloss am Fluss.|伯爵は、川沿いの大きな城に一人で暮らしていた。
+3740|Das {Gremium} entscheidet noch heute über die neue Regelung.|その委員会は、新しい規則について今日中に決定する。
+3741|Er hat sich die {Gunst} der Kundin durch gute Beratung verdient.|彼は丁寧な相談で、その客の好意を得た。
+3742|Für den Streit braucht man ein neues {Gutachten} von einem Fachmann.|その争いには、専門家による新しい鑑定書が必要だ。
+3743|Der {Handwerker} kommt morgen früh, um den Wasserhahn zu reparieren.|職人が、水道の蛇口を直しに明日の朝来る。
+3744|Er klopfte an die {Haustür}, aber niemand öffnete.|彼は玄関のドアをたたいたが、誰も開けなかった。
+3745|Sie wollte das Brot vorsichtig aus dem Ofen {herausnehmen}.|彼女は、パンを注意深くオーブンから取り出したかった。
+3746|In ihrer Rede wollte sie besonders einen Punkt {hervorheben}.|スピーチの中で、彼女はとくに一つの点を強調したかった。
+3747|Die {Hypothese} muss durch einen Versuch bestätigt werden.|その仮説は、実験によって確かめなければならない。
+3748|Der {Innenminister} kündigte neue Maßnahmen für mehr Sicherheit an.|内務大臣は、安全を高めるための新しい対策を発表した。
+3749|Das Museum zeigt eine Ausstellung über die Geschichte des {Islam}.|その博物館では、イスラム教の歴史についての展示をしている。
+3750|Der {Italiener} an der Theke bestellte einen Espresso.|カウンターのイタリア人男性は、エスプレッソを注文した。

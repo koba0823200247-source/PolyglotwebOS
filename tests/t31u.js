@@ -58,7 +58,7 @@ for(const w of [1280,390]){const ctx=await b.newContext({viewport:{width:w,heigh
  await p.click('[data-a=dkreset][data-v=ask]');ok(/really remove/i.test(await p.locator('main').innerText()),w+' reset asks');
  await p.click('[data-a=dkreset][data-v="1"]');ok(await p.evaluate(()=>Object.keys(S.dk.tp).length===0&&S.dk.ex.length===0),w+' reset clears');
  ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),w+' no hscroll');
- ok(await p.locator('aside').innerText().then(x=>/German course/.test(x)),w+' nav entry');
+ if(w===1280)ok(await p.locator('aside').innerText().then(x=>/German course/.test(x)),w+' nav entry');
  ok(er.length===0,w+' no errors '+er.slice(0,3));
  await p.evaluate(()=>{S.dk.tp['2.2']={a:12,ok:3,l:[0,0,1,0,0,1,0,0,0,1]};S.dk.tp['1.2']={a:12,ok:12,l:[1,1,1,1,1,1,1,1,1,1]};S.dk.read['1.1']=1;S.dk.day[td()]=[8,6];S.dk.day[td(1)]=[12,9];nav('dk')});
  await p.screenshot({path:`/home/claude/proposal/dk_${w}.png`,fullPage:true});

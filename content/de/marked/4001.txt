@@ -1,0 +1,34 @@
+4001|Der {Prinz} verliebte sich in das Mädchen, das auf dem Fest getanzt hatte.|王子は、祭りで踊っていたその娘に恋をした。
+4002|Das {Profil} der Bewerberin passt sehr gut zu der Stelle.|その応募者のプロフィールは、この職にとてもよく合っている。
+4003|Der Müll aus dem Kraftwerk ist {radioaktiv} und muss sicher gelagert werden.|発電所から出るごみは放射性で、安全に保管しなければならない。
+4004|Er setzte sich ruhig hin, um über sein Leben zu {reflektieren}.|彼は静かに座って、自分の人生についてじっくり考えた。
+4005|Die Kosten stehen in keiner {Relation} zum Nutzen.|費用は、得られる利益とまったく釣り合っていない。
+4006|Das Schiff wurde vom {Riff} schwer beschädigt.|その船は、岩礁にぶつかって大きく壊れた。
+4007|Vor der Kasse stand eine lange {Schlange} von Leuten mit vollen Einkaufswagen.|レジの前には、いっぱいになったカートを持った人たちの長い行列ができていた。
+4008|Die Katze {schlich} leise durch den Garten und beobachtete die Vögel.|猫は、鳥を見ながら庭をそっと忍び歩いた。
+4009|Auf dem Bauernhof leben zwei {Schweine}, drei Kühe und viele Hühner.|その農場には、豚が二頭、牛が三頭、そしてたくさんのニワトリがいる。
+4010|Im Sommer {segeln} wir am Wochenende gern auf dem großen See.|夏の週末、私たちは大きな湖でよくヨットに乗る。
+4011|Mit achtzehn wollte sie ihre {Selbstständigkeit} beweisen und zog aus.|十八歳のとき、彼女は自立を証明しようと、家を出た。
+4012|Die neue {Siedlung} am Stadtrand hat einen Spielplatz und einen kleinen Laden.|町はずれの新しい団地には、遊び場と小さな店がある。
+4013|Er hat eine {solide} Ausbildung und findet leicht eine Stelle.|彼はしっかりした教育を受けているので、仕事を見つけやすい。
+4014|Über der Tür des Hauses stand ein alter {Spruch} in goldenen Buchstaben.|その家のドアの上には、金文字で古い格言が書かれていた。
+4015|Die Firma hat noch keine {Stellungnahme} zu den Vorwürfen abgegeben.|会社は、その非難についての見解を、まだ発表していない。
+4016|Ein einzelner {Strahl} der Sonne fiel durch das Loch im Dach.|一筋の日の光が、屋根の穴から差し込んだ。
+4017|Er {strebt} nach einem ruhigen Leben auf dem Land.|彼は、田舎での静かな暮らしを目指している。
+4018|Die {Strömung} des Flusses war so stark, dass wir nicht schwimmen konnten.|川の流れがとても強くて、私たちは泳げなかった。
+4019|Der {technologische} Wandel verändert, wie wir arbeiten und lernen.|技術的な変化が、私たちの働き方や学び方を変えている。
+4020|Die Wäsche muss noch zwei Stunden in der Sonne {trocknen}.|洗濯物は、あと二時間、日なたで乾かさなければならない。
+4021|Der Radfahrer {überholte} das Auto und verschwand hinter der Kurve.|自転車の人は、車を追い越して、カーブの向こうに消えた。
+4022|Der Lärm auf der Baustelle war für uns alle {unerträglich}.|工事現場の騒音は、私たちみんなにとって耐えがたかった。
+4023|Wir wollten das Fahrrad für die Nacht im Keller {unterstellen}.|私たちは、自転車を夜のあいだ地下室に預けたかった。
+4024|Die {Verbindlichkeit} von Absprachen ist in unserem Team sehr wichtig.|取り決めを守る拘束力は、私たちのチームではとても大切だ。
+4025|Das alte Auto {verbraucht} mehr als zehn Liter Benzin auf hundert Kilometer.|その古い車は、100キロ走るのに10リットル以上のガソリンを消費する。
+4026|Du solltest deine Freunde nicht {vernachlässigen}, nur weil du viel arbeitest.|仕事が忙しいからといって、友だちをおろそかにしてはいけないよ。
+4027|Das {Volumen} der Kiste beträgt etwa sechzig Liter.|その箱の容量は、約60リットルだ。
+4028|Der Bus fuhr einfach an der Haltestelle {vorbei} und hielt nicht an.|バスは、停留所を通り過ぎて、そのまま止まらなかった。
+4029|Die Schülerin wird ein Gedicht vor der ganzen Klasse {vortragen}.|その生徒は、クラス全員の前で詩を発表する。
+4030|Das Wort {Weib} klingt heute altmodisch und wird oft als abwertend empfunden.|「Weib」という語は、今では古めかしく響き、しばしば見下した表現と受け取られる。
+4031|Sie ist in einer {westdeutschen} Stadt geboren und später nach Berlin gezogen.|彼女は西ドイツの町で生まれ、のちにベルリンに移った。
+4032|Nur Mitarbeiter mit Passwort haben {Zugriff} auf diese Daten.|パスワードを持つ職員だけが、このデータにアクセスできる。
+4033|Der Redner bedankte sich bei den {Zuhörern} für ihre Aufmerksamkeit.|話し手は、聴衆の注目に感謝した。
+4034|Das war {zweifellos} der schönste Urlaub, den wir je gemacht haben.|あれは疑いなく、私たちがこれまでに過ごした中で最高の休暇だった。
