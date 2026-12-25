@@ -3855,8 +3855,9 @@ navHTML=function(){var cl=curLang(),h='<div class="logo">POLYGLOT<b>OS</b></div>
 var po=P.prog;P.prog=function(){return po()+'<h2 style="margin-top:24px">Sources</h2><div class="card"><div class="row" style="margin:0">'+btn("go","src","Sources you added","g")+btn("go","lib","Research library","g")+"</div></div>"};
 })();
 
-/* v35: browser voice is the default again. The Claude voice stays available as a choice (Audio Lab, Progress). */
-(function(){S.set=S.set||{};if(!S.set.engineChosen&&S.set.engine!=="browser"){S.set.engine="browser";save()}})();
+/* v35: the Claude voice is the default again. v9 picks it when it is available and nothing was chosen.
+   This undoes the browser default that an earlier v35 saved for people who never chose an engine. */
+(function(){S.set=S.set||{};if(!S.set.engineChosen&&S.set.engine==="browser"){delete S.set.engine;save()}})();
 
 /* v36: lesson tracker. Records each study session per lesson, counts them, and schedules the next review
    with an expanding interval (1, 3, 7, 14, 30, 60, 120 days). State: S.lt[id]={n,s,last,due,h:[dates],u:[undo]}. */

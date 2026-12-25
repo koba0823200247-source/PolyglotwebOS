@@ -66,5 +66,5 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 - All content is AI-written and not reviewed by a native speaker or teacher. Not tested in the real claude.ai viewer. Core words 3251–4034 now have long examples and reading texts (written Dec 25, 2026; source lines with `{form}` markers in `content/de/marked/`, one sentence per word). The reading texts for these four bands are lists of single sentences, not connected stories.
 
 ## v35–v36
-- v35: the browser voice is the default again. The Claude voice stays available as a choice.
+- v35: the Claude voice is the default again (the earlier browser default was a mistake).
 - v36: lesson tracker (`S.lt`). Records sessions per lesson, counts them, and schedules reviews after 1, 3, 7, 14, 30, 60 and 120 days. Hard goes one step back, OK one step forward, Easy two. Studying before the date adds to the count and keeps the date. Reminders show on Today, Review and as a menu badge. No push notifications. Test: `tests/t36.js`.
