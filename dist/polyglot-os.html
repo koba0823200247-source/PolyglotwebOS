@@ -3844,6 +3844,9 @@ navHTML=function(){var cl=curLang(),h='<div class="logo">POLYGLOT<b>OS</b></div>
 var po=P.prog;P.prog=function(){return po()+'<h2 style="margin-top:24px">Sources</h2><div class="card"><div class="row" style="margin:0">'+btn("go","src","Sources you added","g")+btn("go","lib","Research library","g")+"</div></div>"};
 })();
 
+/* v35: browser voice is the default again. The Claude voice stays available as a choice (Audio Lab, Progress). */
+(function(){S.set=S.set||{};if(!S.set.engineChosen&&S.set.engine!=="browser"){S.set.engine="browser";save()}})();
+
 
 render();
 </script>

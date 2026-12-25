@@ -1,7 +1,7 @@
 """Build dist/polyglot-os.html from src/. Run from the repository root: python3 tools/build.py"""
 import re, sys
 base = open('src/base/polyglot-os-v6.html', encoding='utf-8').read()
-order = ['v7.js','v8_fix.js','v8_listen.js','v8_visual.js','v9.js','v10_data.js','v10_data2.js','v10.js','v11.js','v12.js','v13.js','v14.js','v15.js','v16.js','v17.js','v18.js','v19.js','v20.js','v21.js','v22.js','v23.js','v24.js','v25_data.js','v26_data.js','v27_data.js','v25.js','v28.js','v29_data.js','v29.js','v30.js','v31.js','v31ui.js','v32.js','v33.js','v34.js']
+order = ['v7.js','v8_fix.js','v8_listen.js','v8_visual.js','v9.js','v10_data.js','v10_data2.js','v10.js','v11.js','v12.js','v13.js','v14.js','v15.js','v16.js','v17.js','v18.js','v19.js','v20.js','v21.js','v22.js','v23.js','v24.js','v25_data.js','v26_data.js','v27_data.js','v25.js','v28.js','v29_data.js','v29.js','v30.js','v31.js','v31ui.js','v32.js','v33.js','v34.js','v35.js']
 js = "".join(open('src/modules/'+f, encoding='utf-8').read()+"\n" for f in order)
 css = open('src/modules/v8.css', encoding='utf-8').read()+open('src/modules/v25.css', encoding='utf-8').read()+open('src/modules/v28.css', encoding='utf-8').read()+open('src/modules/v30.css', encoding='utf-8').read()+open('src/modules/v33.css', encoding='utf-8').read()
 assert base.count("\nrender();\n</script>") == 1
