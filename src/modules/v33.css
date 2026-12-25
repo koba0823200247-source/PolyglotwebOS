@@ -1,0 +1,10 @@
+/* v33: unify old grey blocks with the outline look */
+.dhero{background:var(--tint,#FDE9E4);border:var(--line);border-radius:18px;padding:20px}
+.ex,.dex{background:#fff;border:var(--line);border-radius:14px}
+.dex:hover,.ex:hover{background:#FFFBEA}
+.gord>div,table.gt th,table.gt td{border-radius:8px}
+.gord>div{border:var(--line);background:#fff}
+.vs.cur{background:#FFF3C4;border:2px solid var(--ink)}
+.vlad-r.l0{border:2px solid var(--ink)}
+.dr{border-bottom:2px solid #E4E7EC}
+.dr:hover{background:#FFF3C4}
