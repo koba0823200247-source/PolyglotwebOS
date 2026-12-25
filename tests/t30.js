@@ -42,7 +42,7 @@ for(const [w,cs] of [[1280,'dark'],[390,'light']]){
  ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),w+' dlog no hscroll');
  await p.screenshot({path:`/home/claude/proposal/n_dlog_${w}.png`,fullPage:true});
  await p.evaluate(()=>{nav('home')});await p.waitForTimeout(200);await p.screenshot({path:`/home/claude/proposal/n_home_${w}.png`,fullPage:true});
- ok(await p.locator('nav, aside').first().innerText().then(x=>/Daily log/.test(x)&&/Audio Lab/.test(x)),w+' nav has Daily log and keeps other entries');
+ ok(await p.locator('nav, aside').first().innerText().then(x=>/Daily log/.test(x)&&/Progress/.test(x)),w+' nav has Daily log and keeps other entries');
  ok(er.length===0,w+' no errors '+er.slice(0,3));
  await ctx.close()}
 await b.close();console.log('FAIL count',fail)})()

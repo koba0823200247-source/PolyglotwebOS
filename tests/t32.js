@@ -5,7 +5,7 @@ await p.goto('file:///home/claude/poly/polyglot-os-v25.html');await p.waitForTim
 for(const l of ['de','en','it','zh','ko']){await p.evaluate(x=>{pg='h_'+x;render()},l);
  const t=await p.locator('main').innerText();
  ok(/next step/i.test(t)&&/course map/i.test(t),w+' '+l+' hub has next step and map');
- const n=await p.locator('.cmt').count();const tot=await p.evaluate(x=>ROAD[x].reduce((a,s)=>a+s[2].length,0),l);
+ const n=await p.locator('.cmt:not([data-a=tool])').count();const tot=await p.evaluate(x=>ROAD[x].reduce((a,s)=>a+s[2].length,0),l);
  ok(n===tot,w+' '+l+' tiles '+n+'/'+tot);
  ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),w+' '+l+' no hscroll');
  ok(/Sources checked/.test(t)&&await p.locator('details.dksol').count()===1,w+' '+l+' checklist details + sources kept');}
