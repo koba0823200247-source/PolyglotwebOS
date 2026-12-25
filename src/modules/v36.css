@@ -1,0 +1,11 @@
+.les-r{flex-wrap:wrap;gap:10px 12px}
+.les-r .sp{min-width:0;flex:1 1 220px}
+.les-a{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-left:auto}
+.les-a .btn,.les-ask .btn{padding:6px 14px;font-size:14px}
+.les-ask{flex:1 1 100%;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.les-flt{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.les-flt .btn{padding:6px 14px;font-size:14px}
+.tag.ls-due{background:#FFD9D0}.tag.ls-soon{background:#FFEFB8}.tag.ls-ok{background:#D6F2E4}.tag.ls-new{background:#fff}
+.les-msg{margin-top:14px;background:#EAF3FF}
+.les-r{align-items:flex-start}
+.les-r .dotc{margin-top:8px;flex:none}
