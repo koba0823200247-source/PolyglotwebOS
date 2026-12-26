@@ -19,7 +19,7 @@ await p.click('[data-a=dpo]');await p.waitForTimeout(200);ok(!/使い分け/.tes
 await p.click('[data-a=dpo]');await p.click('[data-a=dnav][data-v="1"]');await p.waitForTimeout(300);
 ok(!/使い分け/.test(await p.innerText('main')),w+' next word opens closed');
 // words without deep data keep the old page
-await p.evaluate(()=>{U.dopen=300;render()});await p.waitForTimeout(300);ok(!await p.locator('[data-a=dpo]').count()&&/example sentences/i.test(await p.innerText('main')),w+' other words keep the old page');
+await p.evaluate(()=>{U.dopen=4000;render()});await p.waitForTimeout(300);ok(!await p.locator('[data-a=dpo]').count()&&/example sentences/i.test(await p.innerText('main')),w+' other words keep the old page');
 ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),w+' no hscroll');
 await p.evaluate(()=>{U.dopen=45;U.dpo=45;render()});await p.waitForTimeout(500);await p.screenshot({path:'g38_'+w+'.png',fullPage:true});
 ok(er.length===0,w+' no errors '+er);}
