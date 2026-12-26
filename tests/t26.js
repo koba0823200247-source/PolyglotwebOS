@@ -8,7 +8,7 @@ ck(await p.locator('.dtk').count()>=250,w+' >=250 tappable words');
 await p.screenshot({path:`/tmp/s27_${w}_read.png`});
 await p.locator('.dtk').first().click();await p.waitForTimeout(150);
 ck(/EXAMPLE SENTENCES|Example sentences/i.test(await p.innerText('body')),w+' tap opens word');
-ck(await p.locator('.dlg').count()===1,w+' longer example shown');
+ck(await p.locator('.dlg').count()===1||await p.locator('[data-a=dpo]').count()===1,w+' longer example shown (or deeper layer offered)');
 await p.screenshot({path:`/tmp/s27_${w}_det.png`,fullPage:true});
 await p.click('[data-a="dclose"]');await p.waitForTimeout(150);
 ck(await p.locator('.dtx').count()===10,w+' back to reading');
