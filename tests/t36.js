@@ -3,7 +3,7 @@ const {chromium}=require('playwright');let fail=0;const ok=(c,m)=>{if(!c){fail++
 async function fresh(w){const ctx=await b.newContext({viewport:{width:w||1280,height:900}});const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(String(e)));
  await p.goto('file:///home/claude/poly/polyglot-os-v25.html');await p.waitForTimeout(700);p.errs=errs;return p}
 let p=await fresh();
-const N=await p.evaluate(()=>LTK.reg().length);ok(N>=60,'registry has lessons: '+N);
+const N=await p.evaluate(()=>LTK.reg().length);ok(N>=40,'registry has lessons: '+N);
 ok(await p.evaluate(()=>{const ids=LTK.reg().map(x=>x.id);return new Set(ids).size===ids.length}),'lesson ids unique');
 ok(await p.evaluate(()=>LTK.reg().every(x=>x.t&&x.l&&x.o&&x.o[1]!==undefined)),'every lesson has title, language and open target');
 ok(await p.evaluate(()=>!LTK.reg().some(x=>/core$|news$|video$/.test(x.id))),'tools are not listed as lessons');

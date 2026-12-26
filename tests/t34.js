@@ -4,7 +4,7 @@ for(const w of [1280,390]){const p=await (await b.newContext({viewport:{width:w,
 await p.goto('file:///home/claude/poly/polyglot-os-v25.html');await p.waitForTimeout(400);
 const nav=await p.evaluate(()=>navHTML().replace(/<[^>]+>/g,'|').replace(/\|+/g,'|'));
 ok(!/Workspace|Video Hub|AI Lab|Audio Lab|Visual Lab|Research Library|News lessons/.test(nav),w+' no workspace group: '+nav.slice(0,120));
-const exp={de:['audio','learn','yt'],en:['audio','learn','yt'],it:['audio'],zh:['audio'],ko:['audio']};
+const exp={de:['audio','learn','yt']};
 for(const l of Object.keys(exp)){await p.evaluate(x=>{pg='h_'+x;render()},l);await p.waitForTimeout(100);
  const got=await p.$$eval('[data-a=tool]',e=>e.map(x=>x.dataset.v.split('|')[0]));ok(JSON.stringify(got)===JSON.stringify(exp[l]),w+' '+l+' tools '+got);
  for(const t of exp[l]){await p.evaluate(x=>{pg='h_'+x;render()},l);await p.click(`[data-a=tool][data-v="${t}|${l}"]`);await p.waitForTimeout(120);

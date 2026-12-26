@@ -73,3 +73,4 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 
 - v38: German Core word page in layers (picture, meaning, one example; button opens usage, collocations, graded examples, memory hook). Deep content for words 1-100 in content/de/deep (format: rank|usage|collocations|3 examples with Japanese|hook|highlight forms|picture text). mk38.py builds v38_data.js.
 - v38 content: Core words 1-250 have layered pages (content/de/deep/d001-d006).
+- v39: German-only mode (other languages hidden, code kept; tag v38-5lang is the 5-language state). Core words 1-500 have layered pages.
