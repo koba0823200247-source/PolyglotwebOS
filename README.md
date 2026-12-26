@@ -68,3 +68,5 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 ## v35–v36
 - v35: the Claude voice is the default again (the earlier browser default was a mistake).
 - v36: lesson tracker (`S.lt`). Records sessions per lesson, counts them, and schedules reviews after 1, 3, 7, 14, 30, 60 and 120 days. Hard goes one step back, OK one step forward, Easy two. Studying before the date adds to the count and keeps the date. Reminders show on Today, Review and as a menu badge. No push notifications. Test: `tests/t36.js`.
+
+- v37: removed from the app: AI lesson, Vocabulary Plus, My words, Diagrams, Research library, Sources you added. Code for them stays in the repo (tag v36-before-cut has the full menu).
