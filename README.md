@@ -72,3 +72,4 @@ Single-file language-learning site (German, English, Italian, Mandarin, Korean).
 - v37: removed from the app: AI lesson, Vocabulary Plus, My words, Diagrams, Research library, Sources you added. Code for them stays in the repo (tag v36-before-cut has the full menu).
 
 - v38: German Core word page in layers (picture, meaning, one example; button opens usage, collocations, graded examples, memory hook). Deep content for words 1-100 in content/de/deep (format: rank|usage|collocations|3 examples with Japanese|hook|highlight forms|picture text). mk38.py builds v38_data.js.
+- v38 content: Core words 1-250 have layered pages (content/de/deep/d001-d006).
