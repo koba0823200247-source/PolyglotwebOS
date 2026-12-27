@@ -42,7 +42,7 @@ function hkeys(e){var b=cl(e.w).toLowerCase(),ks=[],ex={};if(/^[–-]/.test(b))k
  e.alt.forEach(function(a){ks.push({s:cl(a).toLowerCase(),p:0})});
  if(e.p==="verb"&&e.fm){var f0=String(e.fm).split(" · ")[0].split(" ")[0].toLowerCase().replace(/(e?t|st)$/,"");if(f0.length>=3)ks.push({s:f0,p:1,m:3})}
  String(e.fm||"").split(/[\s·\/,]+/).forEach(function(t){t=t.toLowerCase();if(t.length>=3&&!/[()]/.test(t)&&["die","der","das","hat","ist","nur","singular","plural"].indexOf(t)<0&&!ex[t]){ex[t]=1;ks.push({s:t,p:0})}});return ks}
-function hl(s,e){var ks=hkeys(e);return String(s).split(/([A-Za-zÄÖÜäöüß]+)/).map(function(t,i){if(i%2===0)return esc(t);var l=t.toLowerCase();for(var k=0;k<ks.length;k++){var K=ks[k];if(l===K.s||(K.p&&l.indexOf(K.s)===0&&(!K.m||l.length<=K.s.length+K.m))||(K.c&&l.indexOf(K.s)>=0))return'<mark class="dh">'+esc(t)+'</mark>'}return esc(t)}).join("")}
+function hl(s,e){var ks=hkeys(e);return String(s).split(/([A-Za-zÄÖÜäöüßéÉ]+)/).map(function(t,i){if(i%2===0)return esc(t);var l=t.toLowerCase();for(var k=0;k<ks.length;k++){var K=ks[k];if(l===K.s||(K.p&&l.indexOf(K.s)===0&&(!K.m||l.length<=K.s.length+K.m))||(K.c&&l.indexOf(K.s)>=0))return'<mark class="dh">'+esc(t)+'</mark>'}return esc(t)}).join("")}
 function rel(e){var b=cl(e.w).toLowerCase(),k=(e.p==="verb"&&b.length>=6)?b.replace(/e?n$/,""):b;if(k.length<4)return[];var out=[];for(var i=0;i<DE4K.length&&out.length<10;i++){var o=DE4K[i];if(o.r===e.r)continue;var ob=cl(o.w).toLowerCase(),ok=(o.p==="verb"&&ob.length>=6)?ob.replace(/e?n$/,""):ob;if(ok.length>=4&&(ob.indexOf(k)>=0||b.indexOf(ok)>=0))out.push(o)}return out}
 /* filters */
 function posOk(e){var f=U.dp||"all";if(f==="all")return true;if(f==="noun")return e.p==="noun";if(f==="der"||f==="die"||f==="das")return e.a===f;if(f==="fn")return FNPOS.indexOf(e.p)>=0;return e.p===f}
@@ -99,7 +99,7 @@ P.de=function(){if(U.dm==null||U.dm==="")U.dm="list";if(U.db==null)U.db=-2;
  h+=audioBar("de")+cardHTML(DM[w[0]],q.length);return h+src1()};
 function detailHTMLwrap(e){return'<h1>German Core</h1>'+detailHTML(e)+src1()}
 /* reading texts: one set per band of 250 words; every word of the band appears once, marked word{rank} */
-function tkHTML(t){return esc(t).replace(/([A-Za-zÄÖÜäöüß\-]+)\{(\d+)\}/g,function(m,w,r){return'<span class="dtk" data-a="dtk" data-v="'+r+'">'+w+'</span>'})}
+function tkHTML(t){return esc(t).replace(/([A-Za-zÄÖÜäöüßéÉ\-]+)\{(\d+)\}/g,function(m,w,r){return'<span class="dtk" data-a="dtk" data-v="'+r+'">'+w+'</span>'})}
 function tkPlain(t){return String(t).replace(/\{\d+\}/g,"")}
 function readHTML(){var b=U.db<0?0:U.db,T=(window.DETXT&&DETXT[b])||[];var lo=b*BS+1,hi=Math.min(DE4K.length,b*BS+BS);
  var h='<div class="card" style="margin-top:12px"><b>Reading '+lo+'–'+hi+'</b><p class="mu" style="margin:6px 0 0">'+(T.length?T.length+' short texts. Together they use every word of this band once. Tap an underlined word to open it. Texts and translations are AI-written, not reviewed by a native speaker. Because every word must appear, some sentences are stiff or odd; use them to meet the words in context, not as models of style.':'Texts for this band are not written yet.')+'</p></div>';

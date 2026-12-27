@@ -53,7 +53,7 @@ function build(){if(NG)return;NG={};PL={};VX={};ADJS={};INFS={};
  DE4K.forEach(function(e){
   var w=cl(e.w);
   if(e.p==="noun"&&(e.a==="der"||e.a==="die"||e.a==="das"||e.a==="der/die")){var b=w.toLowerCase();if(!NG[b])NG[b]=e;
-   var m,re=/die\s+([A-Za-zÄÖÜäöüß]+)/g;while((m=re.exec(e.fm||""))){var pl=m[1].toLowerCase();if(!PL[pl])PL[pl]=e}}
+   var m,re=/die\s+([A-Za-zÄÖÜäöüßéÉ]+)/g;while((m=re.exec(e.fm||""))){var pl=m[1].toLowerCase();if(!PL[pl])PL[pl]=e}}
   else if(e.p==="adj"){ADJS[w.toLowerCase()]=e}
   else if(e.p==="verb"){
    var inf=w.toLowerCase();if(INFS[inf])return;INFS[inf]=e;
@@ -96,7 +96,7 @@ function sufHint(w,g){var lo=w.toLowerCase();for(var i=0;i<SUF.length;i++){var s
 
 /* ---------- analysis ---------- */
 var CACHE={};
-function toks(s){var parts=s.split(/([A-Za-zÄÖÜäöüß]+)/),W=[];for(var i=1;i<parts.length;i+=2)W.push({t:parts[i],lo:parts[i].toLowerCase(),cap:/^[A-ZÄÖÜ]/.test(parts[i]),comma:/,/.test(parts[i-1]||"")});return W}
+function toks(s){var parts=s.split(/([A-Za-zÄÖÜäöüßéÉ]+)/),W=[];for(var i=1;i<parts.length;i+=2)W.push({t:parts[i],lo:parts[i].toLowerCase(),cap:/^[A-ZÄÖÜ]/.test(parts[i]),comma:/,/.test(parts[i-1]||"")});return W}
 function detOf(w){var lo=w.lo,m;
  if(DEF_F[lo])return{ty:"def",st:"",en:lo,f:DEF_F[lo].slice()};
  if(lo==="euer")return{ty:"ein",st:"euer",en:"",f:EIN_E[""].slice()};
@@ -271,7 +271,7 @@ function panelHTML(r){var h='<div class="gp gp-'+r.cls+'"><div class="gph"><span
  r.lines.forEach(function(l){h+="<li>"+l+"</li>"});h+='</ul><div class="gpb">';
  r.links.forEach(function(l){h+='<button class="btn g gpk" data-a="gtab" data-v="'+esc(l[1])+'">'+esc(l[0])+' →</button>'});
  return h+'</div><div class="gpn">ルールによる推定です。例外・倒置・特殊な用法では外れることがあります。AI が書いた説明で、ドイツ語の先生や母語話者の確認は受けていません。</div></div>'}
-function gx(s,e,id){var R=analyze(s),parts=String(s).split(/([A-Za-zÄÖÜäöüß]+)/),k=0,sel=U.gsel?String(U.gsel).split("|"):null,open=sel&&sel[0]===id?+sel[1]:-1,h="",panel="";
+function gx(s,e,id){var R=analyze(s),parts=String(s).split(/([A-Za-zÄÖÜäöüßéÉ]+)/),k=0,sel=U.gsel?String(U.gsel).split("|"):null,open=sel&&sel[0]===id?+sel[1]:-1,h="",panel="";
  for(var i=0;i<parts.length;i++){if(i%2===0){h+=esc(parts[i]);continue}
   var inner=hl(parts[i],e),r=R[k];
   if(r){var on=k===open;h+='<span class="gw g-'+r.cls+(on?" on":"")+'" data-a="gw" data-v="'+id+"|"+k+'">'+inner+"</span>";if(on)panel=panelHTML(r)}else h+=inner;k++}
