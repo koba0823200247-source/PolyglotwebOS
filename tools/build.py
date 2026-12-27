@@ -7,8 +7,11 @@ css = open('src/modules/v8.css', encoding='utf-8').read()+open('src/modules/v25.
 assert base.count("\nrender();\n</script>") == 1
 s = base.replace("\nrender();\n</script>", "\n"+js+"\nrender();\n</script>")
 i = s.rindex("</style>"); s = s[:i]+"\n"+css+s[i:]
-meta = ('<meta name="claude:search" content="POLYGLOT OS is a quiet white workspace for learning five languages: German and English at advanced level, Italian, Mandarin and Korean from zero. It has curriculum checklists, word cards, exercises, reading lessons, an Audio Lab with listening, dictation and shadowing, a Visual Lab with diagrams, a review queue and a progress page. Progress is saved in the browser.">')
+meta = ('<meta name="claude:search" content="POLYGLOT OS is a quiet white workspace for learning German (B1 to C1) with a Japanese interface. It has 4,034 core words by frequency, a three-layer word page with usage notes and graded examples, grammar topics, reading lessons, listening, a review queue and a lesson tracker. Progress is saved in the browser.">')
 s = re.sub(r'<meta name="claude:search" content="[^"]*">', meta, s, count=1)
+sys.path.insert(0, 'tools')
+from strip import strip
+s, _slog = strip(s)
 out = sys.argv[1] if len(sys.argv) > 1 else 'dist/polyglot-os.html'
 open(out, 'w', encoding='utf-8').write(s)
 print(out, len(s.encode('utf-8')), 'bytes')
