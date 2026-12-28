@@ -4,7 +4,7 @@
 if(typeof P==="undefined"||typeof DEEP==="undefined"||!window.DE25||typeof spk!=="function")return;
 var DM=DE25.DM,SEC=[["Usage","使い分け"],["Forms","よく一緒に使う形"],["Examples","例文(短い → 長い)"],["Hook","覚え方"]];
 function sent(e,x,id){var h=window.GX?GX(x[0],e,id):DE25.hl(x[0],e),m=(DEEP[e.r]||{}).m;
- if(m&&h.indexOf("<mark")<0){var rx=new RegExp("(^|[^A-Za-z\\u00C0-\\u00FF])("+m.join("|")+")(?![A-Za-z\\u00C0-\\u00FF])","gi");h=h.split(/(<[^>]+>)/).map(function(s,i){return i%2?s:s.replace(rx,'$1<mark class="dh">$2</mark>')}).join("")}return h}
+ if(m&&h.indexOf("<mark")<0){var rx=new RegExp("(^|[^A-Za-z\\u00C0-\\u00FF])("+m.join("|")+")(?![A-Za-z\\u00C0-\\u00FF])","gi");h=h.split(/(<[^>]+>)/).map(function(s,i){return i%2?s:s.replace(rx,'$1<mark class="dh">$2</mark>')}).join("");if(h.indexOf("<mark")<0)h=esc(x[0]).replace(rx,'$1<mark class="dh">$2</mark>')}return h}
 function exB(e,x,id){return'<div class="dex"><div class="dexb">'+spk(x[0],"de")+'</div><div class="dext"><div class="dexd">'+sent(e,x,id)+'</div>'+(U.dhj?'':'<div class="dexj">'+esc(x[1])+'</div>')+'</div></div>'}
 function sec(t,b){return'<div class="dpsec"><div class="dpt">'+t+'</div>'+b+'</div>'}
 var oP=P.de;P.de=function(){var h=oP(),r=U.dopen;
