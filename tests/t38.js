@@ -18,8 +18,8 @@ ok((await p.locator('.dpsec .dex').count())===2,w+' two longer examples under th
 await p.click('[data-a=dpo]');await p.waitForTimeout(200);ok(!/使い分け/.test(await p.innerText('main')),w+' toggle closes');
 await p.click('[data-a=dpo]');await p.click('[data-a=dnav][data-v="1"]');await p.waitForTimeout(300);
 ok(!/使い分け/.test(await p.innerText('main')),w+' next word opens closed');
-// words without deep data keep the old page
-await p.evaluate(()=>{U.dopen=4000;render()});await p.waitForTimeout(300);ok(!await p.locator('[data-a=dpo]').count()&&/example sentences/i.test(await p.innerText('main')),w+' other words keep the old page');
+// every core word now has the layered page (last word as a spot check)
+await p.evaluate(()=>{U.dopen=4034;render()});await p.waitForTimeout(300);ok(await p.locator('[data-a=dpo]').count()===1,w+' last word 4034 has the layered page');
 ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),w+' no hscroll');
 await p.evaluate(()=>{U.dopen=45;U.dpo=45;render()});await p.waitForTimeout(500);await p.screenshot({path:'g38_'+w+'.png',fullPage:true});
 ok(er.length===0,w+' no errors '+er);}
